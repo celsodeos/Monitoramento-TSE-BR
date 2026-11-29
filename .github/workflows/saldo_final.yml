@@ -1,0 +1,32 @@
+name: Saldo final (DataJud TSE, sob demanda)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  saldo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Consultar o DataJud dos processos de campanha no TSE
+        run: |
+          mkdir -p dados/brutos/datajud saida
+          python coleta/datajud_lote.py --entrada dados/derivados/numeros_datajud_tse.csv --saida dados/brutos/datajud/tse.jsonl.gz
+          python coleta/datajud_resumo_tse.py --entrada dados/brutos/datajud/tse.jsonl.gz --saida saida/datajud_tse_resumo.csv
+          cp dados/derivados/processos_campanhas.csv dados/derivados/meta.json saida/
+      - name: Gravar no branch de trabalho (fora do site)
+        run: |
+          git init -q pub && cd pub
+          git config user.name "saldo-final"; git config user.email "saldo-final@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git checkout -q -b trabalho-saldo
+          cp ../saida/* .
+          git add . && git commit -q -m "saldo final: DataJud TSE resumido $(date -u +%F)"
+          git push -q -f origin trabalho-saldo
