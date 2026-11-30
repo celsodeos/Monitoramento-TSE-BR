@@ -702,8 +702,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 0Xf2Qz8at6g: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-11-29"
+  "tentativas": 6,
+  "visto": "2026-11-30"
  },
  "0XilO2AH0Zo": {
   "canal": "Jovem Pan News",
@@ -4107,8 +4107,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 8mEaklerA7I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 7,
-  "visto": "2026-11-29"
+  "tentativas": 8,
+  "visto": "2026-11-30"
  },
  "8o1x_Du8rio": {
   "canal": "Jovem Pan News",
@@ -9853,8 +9853,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] M29IW0kn1Yw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-11-29"
+  "tentativas": 6,
+  "visto": "2026-11-30"
  },
  "M3QE1XUj2Ws": {
   "canal": "Reinaldo Azevedo",
@@ -18071,8 +18071,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] eKSUKWQftug: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-11-27"
+  "tentativas": 5,
+  "visto": "2026-11-30"
  },
  "eKh9a1fpj0Y": {
   "canal": "UOL",
@@ -20516,8 +20516,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] kMzNH3AqUFE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-11-29"
+  "tentativas": 4,
+  "visto": "2026-11-30"
  },
  "kN0tLKgihn8": {
   "canal": "Jovem Pan News",
@@ -25202,7 +25202,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-11-29"
+  "visto": "2026-11-30"
  },
  "ucR2sPWZdAA": {
   "canal": "CNN Brasil",
