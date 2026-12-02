@@ -2734,6 +2734,14 @@
   "tentativas": 1,
   "visto": "2026-11-02"
  },
+ "5MLaOrFhDNs": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 5MLaOrFhDNs: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-02"
+ },
  "5Ni6Ad96N48": {
   "canal": "UOL",
   "data": "2026-10-23",
@@ -7038,6 +7046,13 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "FlfY26trgO0": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-02"
+ },
  "FmDK4dqWvbE": {
   "canal": "CNN Brasil",
   "data": "2026-10-22",
@@ -7079,8 +7094,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] FpjB39Hm8P4: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-01"
+  "tentativas": 2,
+  "visto": "2026-12-02"
  },
  "Fq5_Ka0Td_0": {
   "canal": "Jovem Pan News",
@@ -10929,8 +10944,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] OQuEizowalY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-01"
+  "tentativas": 2,
+  "visto": "2026-12-02"
  },
  "OR1EdBFGt5o": {
   "canal": "Reinaldo Azevedo",
@@ -23193,6 +23208,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "qFQs65HHrAw": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] qFQs65HHrAw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-02"
+ },
  "qGIwy3GOn0Y": {
   "canal": "CNN Brasil",
   "data": "2026-10-23",
@@ -23685,9 +23708,10 @@
  "rOLz78JLq_0": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-01"
+  "erro": "DownloadError: ERROR: [youtube] rOLz78JLq_0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-02"
  },
  "rOnsvyngCA4": {
   "canal": "Jovem Pan News",
