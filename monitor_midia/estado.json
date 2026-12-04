@@ -185,9 +185,10 @@
  "-QCe-2VaR4A": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-03"
+  "erro": "DownloadError: ERROR: [youtube] -QCe-2VaR4A: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-04"
  },
  "-Qzuy6sWekI": {
   "canal": "Jovem Pan News",
@@ -2256,8 +2257,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 4FHP5QSgb1M: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-03"
+  "tentativas": 2,
+  "visto": "2026-12-04"
  },
  "4FUsSpKyIjU": {
   "canal": "Reinaldo Azevedo",
@@ -14473,6 +14474,13 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "WRfcfbEmgxE": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-04"
+ },
  "WSkRqOIyEX8": {
   "canal": "CNN Brasil",
   "data": "2026-11-05",
@@ -16624,6 +16632,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "aboxN2f6m38": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-04"
  },
  "acDumLOjM5c": {
   "canal": "Jovem Pan News",
@@ -18852,8 +18867,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] g0LhrWaejAY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-03"
+  "tentativas": 2,
+  "visto": "2026-12-04"
  },
  "g1DeiVbLChg": {
   "canal": "UOL",
@@ -18974,6 +18989,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-01"
+ },
+ "gHc90aV0tpA": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] gHc90aV0tpA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-04"
  },
  "gIlwD7yDKtc": {
   "canal": "Jovem Pan News",
@@ -20815,9 +20838,10 @@
  "l0ySBCZQw8g": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-03"
+  "erro": "DownloadError: ERROR: [youtube] l0ySBCZQw8g: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-04"
  },
  "l2wMPIVHxqc": {
   "canal": "ICL Notícias",
