@@ -187,7 +187,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -QCe-2VaR4A: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-04"
  },
  "-Qzuy6sWekI": {
@@ -8830,6 +8830,14 @@
   "tentativas": 1,
   "visto": "2026-10-24"
  },
+ "Jd4rh9XxFdM": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Jd4rh9XxFdM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-04"
+ },
  "JdXcZGuLXOA": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-31",
@@ -14477,8 +14485,9 @@
  "WRfcfbEmgxE": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] WRfcfbEmgxE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-04"
  },
  "WSkRqOIyEX8": {
@@ -17972,6 +17981,13 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "dvWybPa2PiE": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-04"
+ },
  "dvrSQMdC5RU": {
   "canal": "UOL",
   "data": "2026-11-05",
@@ -18995,7 +19011,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] gHc90aV0tpA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-04"
  },
  "gIlwD7yDKtc": {
@@ -20840,7 +20856,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] l0ySBCZQw8g: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-04"
  },
  "l2wMPIVHxqc": {
