@@ -7986,8 +7986,9 @@
  "Hn11WNgMDkY": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] Hn11WNgMDkY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-08"
  },
  "Hn5ef--OACo": {
@@ -8107,7 +8108,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] IC9_b9jUQa8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-08"
  },
  "IDA6YpDhN0M": {
@@ -9360,8 +9361,9 @@
  "Kc_qwbWTKVU": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] Kc_qwbWTKVU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-08"
  },
  "Kfkt_vLTGnk": {
@@ -16676,7 +16678,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] aboxN2f6m38: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-08"
  },
  "acDumLOjM5c": {
@@ -20153,7 +20155,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] jBHIjY6cqwc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-08"
  },
  "jBKthEYQwGQ": {
@@ -24008,6 +24010,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "rjqcR2Wvb8k": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-08"
  },
  "rk1-sCwM5sU": {
   "canal": "Jovem Pan News",
