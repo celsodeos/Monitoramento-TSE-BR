@@ -4603,7 +4603,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-08"
+  "visto": "2026-12-09"
  },
  "9pnMMA2Eip4": {
   "canal": "Reinaldo Azevedo",
@@ -5471,6 +5471,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-28"
+ },
+ "BiQiDSETdOc": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] BiQiDSETdOc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-09"
  },
  "BjVA4IlUcMc": {
   "canal": "Jovem Pan News",
@@ -7988,8 +7996,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Hn11WNgMDkY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-08"
+  "tentativas": 2,
+  "visto": "2026-12-09"
  },
  "Hn5ef--OACo": {
   "canal": "CNN Brasil",
@@ -8108,8 +8116,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] IC9_b9jUQa8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-08"
+  "tentativas": 3,
+  "visto": "2026-12-09"
  },
  "IDA6YpDhN0M": {
   "canal": "Jovem Pan News",
@@ -9363,8 +9371,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Kc_qwbWTKVU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-08"
+  "tentativas": 2,
+  "visto": "2026-12-09"
  },
  "Kfkt_vLTGnk": {
   "canal": "Jovem Pan News",
@@ -24014,9 +24022,10 @@
  "rjqcR2Wvb8k": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-08"
+  "erro": "DownloadError: ERROR: [youtube] rjqcR2Wvb8k: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-09"
  },
  "rk1-sCwM5sU": {
   "canal": "Jovem Pan News",
