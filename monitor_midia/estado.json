@@ -1773,7 +1773,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 2vN7oUeW-aw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-10"
  },
  "2wMprmUOcGU": {
@@ -4611,7 +4611,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 9o8XpCTgr9o: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-10"
  },
  "9pnMMA2Eip4": {
@@ -6073,6 +6073,14 @@
   "status": "ok",
   "tentativas": 4,
   "visto": "2026-10-25"
+ },
+ "DFVJU5HSS1c": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] DFVJU5HSS1c: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-10"
  },
  "DGw6iKiB2MM": {
   "canal": "CNN Brasil",
@@ -15742,8 +15750,9 @@
  "Z2o5MxH6Rd0": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] Z2o5MxH6Rd0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-10"
  },
  "Z33uulgtdcY": {
@@ -15890,6 +15899,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "ZSuP66TYpPQ": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-10"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -19142,6 +19158,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "gVnX3BOUWFU": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] gVnX3BOUWFU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-10"
  },
  "gX7VeUFzr9k": {
   "canal": "UOL",
