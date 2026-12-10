@@ -1768,6 +1768,14 @@
   "tentativas": 1,
   "visto": "2026-10-28"
  },
+ "2vN7oUeW-aw": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2vN7oUeW-aw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-10"
+ },
  "2wMprmUOcGU": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-11-04",
@@ -4601,9 +4609,10 @@
  "9o8XpCTgr9o": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-09"
+  "erro": "DownloadError: ERROR: [youtube] 9o8XpCTgr9o: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-10"
  },
  "9pnMMA2Eip4": {
   "canal": "Reinaldo Azevedo",
@@ -5477,8 +5486,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] BiQiDSETdOc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-09"
+  "tentativas": 2,
+  "visto": "2026-12-10"
  },
  "BjVA4IlUcMc": {
   "canal": "Jovem Pan News",
@@ -9371,8 +9380,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Kc_qwbWTKVU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-09"
+  "tentativas": 3,
+  "visto": "2026-12-10"
  },
  "Kfkt_vLTGnk": {
   "canal": "Jovem Pan News",
@@ -15730,6 +15739,13 @@
   "tentativas": 1,
   "visto": "2026-11-10"
  },
+ "Z2o5MxH6Rd0": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-10"
+ },
  "Z33uulgtdcY": {
   "canal": "Jovem Pan News",
   "data": "2026-10-26",
@@ -17000,6 +17016,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-23"
+ },
+ "bOf_04dRDPk": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-10"
  },
  "bRlnN4jM67M": {
   "canal": "UOL",
@@ -24024,8 +24047,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] rjqcR2Wvb8k: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-09"
+  "tentativas": 2,
+  "visto": "2026-12-10"
  },
  "rk1-sCwM5sU": {
   "canal": "Jovem Pan News",
