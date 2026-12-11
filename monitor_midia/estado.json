@@ -2331,6 +2331,14 @@
   "tentativas": 1,
   "visto": "2026-10-22"
  },
+ "4JwFslveLYE": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 4JwFslveLYE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-11"
+ },
  "4JyEU73a0RE": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-11-05",
@@ -6079,8 +6087,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DFVJU5HSS1c: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-10"
+  "tentativas": 2,
+  "visto": "2026-12-11"
  },
  "DGw6iKiB2MM": {
   "canal": "CNN Brasil",
@@ -12804,6 +12812,14 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "SjqXXdFW0so": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] SjqXXdFW0so: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-11"
+ },
  "SjwovSO-FOk": {
   "canal": "Jovem Pan News",
   "data": "2026-10-25",
@@ -15903,9 +15919,10 @@
  "ZSuP66TYpPQ": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-10"
+  "erro": "DownloadError: ERROR: [youtube] ZSuP66TYpPQ: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-11"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -17038,7 +17055,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-10"
+  "visto": "2026-12-11"
  },
  "bRlnN4jM67M": {
   "canal": "UOL",
@@ -19164,8 +19181,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] gVnX3BOUWFU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-10"
+  "tentativas": 2,
+  "visto": "2026-12-11"
  },
  "gX7VeUFzr9k": {
   "canal": "UOL",
@@ -26830,6 +26847,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-26"
+ },
+ "yDeFlPqH1DY": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-11"
  },
  "yEl0at4z2xU": {
   "canal": "CNN Brasil",
