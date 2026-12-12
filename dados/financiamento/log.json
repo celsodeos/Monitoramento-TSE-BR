@@ -330,6 +330,155 @@
    "quando": "2026-12-12 16:27:32",
    "linhas": 0,
    "tribunais": 0
+  },
+  {
+   "quando": "2026-12-12 16:31:07",
+   "endpoint": "api_publica_tse",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:08",
+   "endpoint": "api_publica_tre-ac",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:09",
+   "endpoint": "api_publica_tre-al",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:10",
+   "endpoint": "api_publica_tre-am",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:11",
+   "endpoint": "api_publica_tre-ap",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:12",
+   "endpoint": "api_publica_tre-ba",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:13",
+   "endpoint": "api_publica_tre-ce",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:13",
+   "endpoint": "api_publica_tre-df",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:14",
+   "endpoint": "api_publica_tre-es",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:15",
+   "endpoint": "api_publica_tre-go",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:16",
+   "endpoint": "api_publica_tre-ma",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:16",
+   "endpoint": "api_publica_tre-mg",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:17",
+   "endpoint": "api_publica_tre-ms",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:17",
+   "endpoint": "api_publica_tre-mt",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:18",
+   "endpoint": "api_publica_tre-pa",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:19",
+   "endpoint": "api_publica_tre-pb",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:20",
+   "endpoint": "api_publica_tre-pe",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:21",
+   "endpoint": "api_publica_tre-pi",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:21",
+   "endpoint": "api_publica_tre-pr",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:22",
+   "endpoint": "api_publica_tre-rj",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:23",
+   "endpoint": "api_publica_tre-rn",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:24",
+   "endpoint": "api_publica_tre-ro",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:25",
+   "endpoint": "api_publica_tre-rr",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:25",
+   "endpoint": "api_publica_tre-rs",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:26",
+   "endpoint": "api_publica_tre-sc",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:27",
+   "endpoint": "api_publica_tre-se",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:28",
+   "endpoint": "api_publica_tre-sp",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:28",
+   "endpoint": "api_publica_tre-to",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:29",
+   "amostra_assuntos_erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"unable to authenticate with provided credentials and anonymous access is not allowed for this request\",\"additional_unsuccessful_credentials\":\"API key: api key [p6Gc9YkBZuTDd2BzwPmv] has been invalidated\",\"header\":{\"WWW-Authenti"
+  },
+  {
+   "quando": "2026-12-12 16:31:29",
+   "linhas": 0,
+   "tribunais": 0
   }
  ]
 }
