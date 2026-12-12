@@ -1,0 +1,38 @@
+name: Financiamento – DataJud (TSE e TREs)
+
+# Etapa do DataJud isolada, para rodar sem interromper a coleta das receitas.
+on:
+  workflow_dispatch:
+  push:
+    branches: [financiamento]
+    paths: [".github/workflows/financiamento_datajud.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: financiamento-datajud
+  cancel-in-progress: true
+
+jobs:
+  datajud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # chave pública vigente publicada pelo CNJ em datajud-wiki.cnj.jus.br/api-publica/acesso
+      DATAJUD_API_KEY: TXpyMllLSUJIOW84aDU4bldtY2M6ZnQxaTN0WkxRcENaanQzWU9aRGw2dw==
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - working-directory: coleta/financiamento
+        run: python datajud.py
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/financiamento/datajud_* dados/financiamento/log.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Financiamento: DataJud ($(date -u +%Y-%m-%dT%H:%MZ))"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin financiamento && git push origin HEAD:financiamento && break; sleep 15; done
