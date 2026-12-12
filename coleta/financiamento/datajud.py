@@ -11,7 +11,7 @@ datajud_assuntos_tse.csv (assuntos mais frequentes no TSE, para conferir os nome
 import csv, json, os
 from comum import SAIDA, get_json, log
 
-CHAVE = os.environ.get("DATAJUD_API_KEY", "cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw==")
+CHAVE = os.environ.get("DATAJUD_API_KEY") or "cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw=="  # pública (CNJ)
 URL = "https://api-publica.datajud.cnj.jus.br/{ep}/_search"
 UFS = "ac al am ap ba ce df es go ma mg ms mt pa pb pe pi pr rj rn ro rr rs sc se sp to".split()
 ENDPOINTS = ["api_publica_tse"] + [f"api_publica_tre-{u}" for u in UFS]

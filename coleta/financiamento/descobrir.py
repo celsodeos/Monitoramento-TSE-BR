@@ -47,7 +47,8 @@ def main():
     for ano in ANOS:
         # prestação de contas de candidatos
         cand = [u for u in urls if str(ano) in u and re.search(r"prestacao", u) and u.endswith(".zip")
-                and re.search(r"candidato|final", u) and not re.search(r"anual|partido|orgao|comite|parcial", u)]
+                and re.search(r"candidato|final", u) and not re.search(r"anual|partido|orgao|comite|parcial|_sup_|suplementar|cnpj|extrato", u)]
+        cand.sort(key=lambda u: 0 if re.search(r"prestacao_final_|candidatos_", u) else 1)
         cand += [CDN_PC + n for n in PALPITES_PC.get(ano, [])] + [CDN_PC + f"prestacao_de_contas_eleitorais_candidatos_{ano}.zip"]
         for u in cand:
             info = existe(u)
