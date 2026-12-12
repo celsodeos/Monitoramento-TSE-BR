@@ -1,10 +1,10 @@
 {
  "prestacao_contas": {
   "2014": {
-   "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_contas_final_sup_2014.zip",
+   "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_final_2014.zip",
    "ok": true,
-   "tamanho": "525007",
-   "modificado": "Fri, 18 Aug 2017 00:20:18 GMT"
+   "tamanho": "202146097",
+   "modificado": "Tue, 03 Jun 2025 14:38:53 GMT"
   },
   "2016": {
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_contas_final_2016.zip",
@@ -55,22 +55,22 @@
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processo_eleitoral_2020.zip",
    "decisoes": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processos_eleitorais_decisoes_2020.zip",
    "ok": true,
-   "tamanho": "45645539",
-   "modificado": "Fri, 11 Dec 2026 07:06:55 GMT"
+   "tamanho": "45545963",
+   "modificado": "Sat, 12 Dec 2026 07:08:38 GMT"
   },
   "2022": {
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processo_eleitoral_2022.zip",
    "decisoes": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processos_eleitorais_decisoes_2022.zip",
    "ok": true,
-   "tamanho": "6555136",
-   "modificado": "Fri, 11 Dec 2026 08:41:41 GMT"
+   "tamanho": "6635192",
+   "modificado": "Sat, 12 Dec 2026 08:41:52 GMT"
   },
   "2024": {
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processo_eleitoral_2024.zip",
    "decisoes": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processos_eleitorais_decisoes_2024.zip",
    "ok": true,
-   "tamanho": "51962265",
-   "modificado": "Fri, 11 Dec 2026 08:05:49 GMT"
+   "tamanho": "52304996",
+   "modificado": "Sat, 12 Dec 2026 08:06:06 GMT"
   },
   "2026": {
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/processual/processo_eleitoral_2026.zip",
