@@ -479,6 +479,2027 @@
    "quando": "2026-12-12 16:31:29",
    "linhas": 0,
    "tribunais": 0
+  },
+  {
+   "quando": "2026-12-12 16:48:22",
+   "endpoint": "api_publica_tse",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:48:30",
+   "endpoint": "api_publica_tse",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:48:33",
+   "endpoint": "api_publica_tse",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:48:41",
+   "endpoint": "api_publica_tse",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:48:50",
+   "endpoint": "api_publica_tse",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:48:58",
+   "endpoint": "api_publica_tse",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:02",
+   "endpoint": "api_publica_tse",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:09",
+   "endpoint": "api_publica_tse",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:13",
+   "endpoint": "api_publica_tse",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:15",
+   "endpoint": "api_publica_tse",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:17",
+   "endpoint": "api_publica_tse",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:20",
+   "endpoint": "api_publica_tse",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tse]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Please "
+  },
+  {
+   "quando": "2026-12-12 16:49:30",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:34",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:40",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:42",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:44",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:48",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:50",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:52",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:49:58",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:05",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:08",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:13",
+   "endpoint": "api_publica_tre-ac",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ac]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:22",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:24",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:26",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:34",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:38",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:45",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:50:53",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:01",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:04",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:10",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:12",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:14",
+   "endpoint": "api_publica_tre-al",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-al]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:28",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:33",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:36",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:40",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:41",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:42",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:47",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:53",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:51:58",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:03",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:08",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:11",
+   "endpoint": "api_publica_tre-am",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-am]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:13",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:14",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:15",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:17",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:19",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:20",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:22",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:24",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:26",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:32",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:33",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:35",
+   "endpoint": "api_publica_tre-ap",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ap]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:49",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:50",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:54",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:55",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:52:57",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:00",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:04",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:13",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:15",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:17",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:22",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:28",
+   "endpoint": "api_publica_tre-ba",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ba]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:39",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:40",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:42",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:47",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:49",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:52",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:53:57",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:02",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:04",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:05",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:06",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:08",
+   "endpoint": "api_publica_tre-ce",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ce]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:26",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:29",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:37",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:40",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:46",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:51",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:54",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:54:56",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:02",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:06",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:12",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:16",
+   "endpoint": "api_publica_tre-df",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-df]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:19",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:23",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:27",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:30",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:32",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:35",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:37",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:40",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:42",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:43",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:45",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:46",
+   "endpoint": "api_publica_tre-es",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-es]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:49",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:56",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:55:58",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:00",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:04",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:07",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:09",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:13",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:16",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:19",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:22",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:26",
+   "endpoint": "api_publica_tre-go",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-go]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:32",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:34",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:37",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:40",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:42",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:43",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:45",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:49",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:52",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:55",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:57",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:56:58",
+   "endpoint": "api_publica_tre-ma",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ma]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:01",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:03",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:04",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:07",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:11",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:17",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:19",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:21",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:23",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:26",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:27",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:30",
+   "endpoint": "api_publica_tre-mg",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mg]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:32",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:33",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:34",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:35",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:37",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:39",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:43",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:46",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:49",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:51",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:54",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:57:59",
+   "endpoint": "api_publica_tre-ms",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ms]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:08",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:12",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:14",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:15",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:18",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:20",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:22",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:24",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:28",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:33",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:35",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:39",
+   "endpoint": "api_publica_tre-mt",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-mt]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:46",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:48",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:51",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:53",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:55",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:57",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:58:59",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:03",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:04",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:06",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:08",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:10",
+   "endpoint": "api_publica_tre-pa",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pa]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:12",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:13",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:13",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:17",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:19",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:20",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:22",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:23",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:38",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:41",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:42",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:43",
+   "endpoint": "api_publica_tre-pb",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pb]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:52",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:53",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:54",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:55",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 16:59:57",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:03",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:12",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:25",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:28",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:30",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:32",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:33",
+   "endpoint": "api_publica_tre-pe",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pe]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:41",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:45",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:52",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:56",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:57",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:00:59",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:01",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:02",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:04",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:07",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:10",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:13",
+   "endpoint": "api_publica_tre-pi",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pi]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:19",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:21",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:21",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:22",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:24",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:27",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:28",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:28",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:31",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:33",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:37",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:38",
+   "endpoint": "api_publica_tre-pr",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-pr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:43",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:44",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:45",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:46",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:47",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:48",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:49",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:50",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:53",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:54",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:58",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:01:59",
+   "endpoint": "api_publica_tre-rj",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rj]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:03",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:06",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:07",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:08",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:11",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:13",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:15",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:16",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:17",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:19",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:20",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:22",
+   "endpoint": "api_publica_tre-rn",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rn]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:26",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:30",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:33",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:37",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:41",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:42",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:43",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:44",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:46",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:50",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:52",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:02:55",
+   "endpoint": "api_publica_tre-ro",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-ro]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:02",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:03",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:07",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:08",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:09",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:11",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:12",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:13",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:15",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:16",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:18",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:19",
+   "endpoint": "api_publica_tre-rr",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rr]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:21",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:22",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:22",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:23",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:25",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:27",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:28",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:30",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:31",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:37",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:41",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:42",
+   "endpoint": "api_publica_tre-rs",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-rs]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:47",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:52",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:54",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:56",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:56",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:57",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:58",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:03:59",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:00",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:00",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:02",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:03",
+   "endpoint": "api_publica_tre-sc",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sc]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:08",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:13",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:15",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:16",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:19",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:33",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:34",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:37",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:39",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:39",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:41",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:43",
+   "endpoint": "api_publica_tre-se",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-se]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:50",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:54",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:56",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:57",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:58",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:04:59",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:00",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:04",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:05",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:06",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:09",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:10",
+   "endpoint": "api_publica_tre-sp",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-sp]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:32",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "captacao_gasto_ilicito_30A",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:36",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "abuso_poder_economico",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:44",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "doacao_acima_limite",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:47",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "fonte_vedada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:49",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "origem_nao_identificada",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:51",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "fefc",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:55",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "fundo_partidario",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:57",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "prestacao_contas_candidato",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:05:59",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "prestacao_contas_partido",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:06:01",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "falsidade_ideologica",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:06:02",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "classe_prestacao_contas_eleitorais",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:06:03",
+   "endpoint": "api_publica_tre-to",
+   "recorte": "classe_prestacao_contas_anual",
+   "erro": "HTTP 400: {\"error\":{\"root_cause\":[{\"type\":\"illegal_argument_exception\",\"reason\":\"Fielddata is disabled on [grau] in [api_publica_tre-to]. Text fields are not optimised for operations that require per-document field data like aggregations and sorting, so these operations are disabled by default. Plea"
+  },
+  {
+   "quando": "2026-12-12 17:06:05",
+   "linhas": 0,
+   "tribunais": 28
   }
  ],
  "processual": [
