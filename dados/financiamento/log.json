@@ -480,5 +480,37 @@
    "linhas": 0,
    "tribunais": 0
   }
+ ],
+ "processual": [
+  {
+   "quando": "2026-12-12 16:31:38",
+   "ano": 2018,
+   "processos": 99235,
+   "financiamento": 44332
+  },
+  {
+   "quando": "2026-12-12 16:32:54",
+   "ano": 2020,
+   "processos": 1487922,
+   "financiamento": 642605
+  },
+  {
+   "quando": "2026-12-12 16:34:14",
+   "ano": 2022,
+   "processos": 185794,
+   "financiamento": 72775
+  },
+  {
+   "quando": "2026-12-12 16:35:38",
+   "ano": 2024,
+   "processos": 1254551,
+   "financiamento": 516301
+  },
+  {
+   "quando": "2026-12-12 16:36:47",
+   "ano": 2026,
+   "processos": 133002,
+   "financiamento": 48422
+  }
  ]
 }
