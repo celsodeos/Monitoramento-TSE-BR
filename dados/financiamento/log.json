@@ -90,5 +90,156 @@
     }
    }
   }
+ ],
+ "datajud": [
+  {
+   "quando": "2026-12-12 16:27:13",
+   "endpoint": "api_publica_tse",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tse/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\",\"re"
+  },
+  {
+   "quando": "2026-12-12 16:27:14",
+   "endpoint": "api_publica_tre-ac",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ac/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:14",
+   "endpoint": "api_publica_tre-al",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-al/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:15",
+   "endpoint": "api_publica_tre-am",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-am/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:16",
+   "endpoint": "api_publica_tre-ap",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ap/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:17",
+   "endpoint": "api_publica_tre-ba",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ba/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:17",
+   "endpoint": "api_publica_tre-ce",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ce/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:18",
+   "endpoint": "api_publica_tre-df",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-df/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:19",
+   "endpoint": "api_publica_tre-es",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-es/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:19",
+   "endpoint": "api_publica_tre-go",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-go/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:20",
+   "endpoint": "api_publica_tre-ma",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ma/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:21",
+   "endpoint": "api_publica_tre-mg",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-mg/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:21",
+   "endpoint": "api_publica_tre-ms",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ms/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:22",
+   "endpoint": "api_publica_tre-mt",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-mt/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:23",
+   "endpoint": "api_publica_tre-pa",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-pa/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:24",
+   "endpoint": "api_publica_tre-pb",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-pb/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:24",
+   "endpoint": "api_publica_tre-pe",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-pe/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:25",
+   "endpoint": "api_publica_tre-pi",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-pi/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:26",
+   "endpoint": "api_publica_tre-pr",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-pr/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:26",
+   "endpoint": "api_publica_tre-rj",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-rj/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:27",
+   "endpoint": "api_publica_tre-rn",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-rn/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:28",
+   "endpoint": "api_publica_tre-ro",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-ro/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:28",
+   "endpoint": "api_publica_tre-rr",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-rr/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:29",
+   "endpoint": "api_publica_tre-rs",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-rs/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:29",
+   "endpoint": "api_publica_tre-sc",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-sc/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:30",
+   "endpoint": "api_publica_tre-se",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-se/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:31",
+   "endpoint": "api_publica_tre-sp",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-sp/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:31",
+   "endpoint": "api_publica_tre-to",
+   "erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tre-to/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\","
+  },
+  {
+   "quando": "2026-12-12 16:27:32",
+   "amostra_assuntos_erro": "HTTP 401: {\"error\":{\"root_cause\":[{\"type\":\"security_exception\",\"reason\":\"missing authentication credentials for REST request [/api_publica_tse/_search]\",\"header\":{\"WWW-Authenticate\":[\"Basic realm=\\\"security\\\" charset=\\\"UTF-8\\\"\",\"Bearer realm=\\\"security\\\"\",\"ApiKey\"]}}],\"type\":\"security_exception\",\"re"
+  },
+  {
+   "quando": "2026-12-12 16:27:32",
+   "linhas": 0,
+   "tribunais": 0
+  }
  ]
 }
