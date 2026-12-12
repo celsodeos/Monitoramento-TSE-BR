@@ -1,0 +1,68 @@
+name: Financiamento de campanha (TSE + DataJud)
+
+# Coleta interna para o estudo sobre a EC 143/2026. Não altera as páginas públicas:
+# grava apenas em dados/financiamento/ no branch em que roda.
+on:
+  workflow_dispatch:
+    inputs:
+      anos:
+        description: "Eleições para as receitas (vazio = todas as disponíveis)"
+        required: false
+        default: ""
+  push:
+    branches: [financiamento]
+    paths: ["coleta/financiamento/**", ".github/workflows/financiamento.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: financiamento
+  cancel-in-progress: true
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      FIN_TMP: /tmp/financiamento
+      DATAJUD_API_KEY: ${{ secrets.DATAJUD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Liberar espaço em disco
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true; df -h /
+      - name: Função de gravação
+        run: |
+          cat > /tmp/gravar.sh <<'EOF'
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/financiamento
+          git diff --cached --quiet && exit 0
+          git commit -m "Financiamento: $1 ($(date -u +%Y-%m-%dT%H:%MZ))"
+          for i in 1 2 3; do git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 10; done
+          EOF
+      - name: Inventário do Portal de Dados Abertos
+        working-directory: coleta/financiamento
+        run: python descobrir.py
+      - run: bash /tmp/gravar.sh inventario
+      - name: DataJud (TSE e TREs)
+        continue-on-error: true
+        working-directory: coleta/financiamento
+        run: python datajud.py
+      - run: bash /tmp/gravar.sh datajud
+      - name: SIG/TSE processual
+        continue-on-error: true
+        working-directory: coleta/financiamento
+        run: python processual.py
+      - run: bash /tmp/gravar.sh processual
+      - name: Receitas de campanha
+        continue-on-error: true
+        working-directory: coleta/financiamento
+        run: python receitas.py ${{ github.event.inputs.anos && format('--anos {0}', github.event.inputs.anos) || '' }}
+      - run: bash /tmp/gravar.sh receitas
