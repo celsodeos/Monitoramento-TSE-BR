@@ -2336,8 +2336,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 4JwFslveLYE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-12"
+  "tentativas": 3,
+  "visto": "2026-12-13"
  },
  "4JyEU73a0RE": {
   "canal": "Reinaldo Azevedo",
@@ -5146,7 +5146,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-12"
+  "visto": "2026-12-13"
  },
  "AyW7ogxfdaA": {
   "canal": "Jovem Pan News",
@@ -6094,8 +6094,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DFVJU5HSS1c: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-12"
+  "tentativas": 4,
+  "visto": "2026-12-13"
  },
  "DGw6iKiB2MM": {
   "canal": "CNN Brasil",
@@ -12824,8 +12824,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] SjqXXdFW0so: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-12"
+  "tentativas": 3,
+  "visto": "2026-12-13"
  },
  "SjwovSO-FOk": {
   "canal": "Jovem Pan News",
@@ -15928,8 +15928,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ZSuP66TYpPQ: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-12"
+  "tentativas": 3,
+  "visto": "2026-12-13"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -16525,8 +16525,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] a70bc0YhJJU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-12"
+  "tentativas": 2,
+  "visto": "2026-12-13"
  },
  "a7PAduDUGWc": {
   "canal": "UOL",
@@ -17070,7 +17070,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-12"
+  "visto": "2026-12-13"
  },
  "bRlnN4jM67M": {
   "canal": "UOL",
@@ -26868,7 +26868,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-12"
+  "visto": "2026-12-13"
  },
  "yEl0at4z2xU": {
   "canal": "CNN Brasil",
