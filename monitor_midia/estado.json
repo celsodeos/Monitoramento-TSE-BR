@@ -2336,8 +2336,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 4JwFslveLYE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-13"
+  "tentativas": 5,
+  "visto": "2026-12-14"
  },
  "4JyEU73a0RE": {
   "canal": "Reinaldo Azevedo",
@@ -6094,8 +6094,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DFVJU5HSS1c: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-13"
+  "tentativas": 6,
+  "visto": "2026-12-14"
  },
  "DGw6iKiB2MM": {
   "canal": "CNN Brasil",
@@ -15928,8 +15928,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ZSuP66TYpPQ: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-13"
+  "tentativas": 5,
+  "visto": "2026-12-14"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -16525,8 +16525,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] a70bc0YhJJU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-13"
+  "tentativas": 4,
+  "visto": "2026-12-14"
  },
  "a7PAduDUGWc": {
   "canal": "UOL",
@@ -17070,7 +17070,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "bRlnN4jM67M": {
   "canal": "UOL",
@@ -26866,9 +26866,10 @@
  "yDeFlPqH1DY": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-13"
+  "erro": "DownloadError: ERROR: [youtube] yDeFlPqH1DY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-14"
  },
  "yEl0at4z2xU": {
   "canal": "CNN Brasil",
