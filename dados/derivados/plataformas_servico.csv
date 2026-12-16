@@ -26,7 +26,7 @@ ano,grupo,instancia,servico,identificado_por,processos
 2022,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,WhatsApp,nome da parte,1
 2022,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,não identificado,,20
 2026,"Google (Google, YouTube)",TREs,YouTube,outra parte do processo,1
-2026,"Google (Google, YouTube)",TREs,não identificado,,9
+2026,"Google (Google, YouTube)",TREs,não identificado,,10
 2026,"Google (Google, YouTube)",TSE,não identificado,,2
 2026,"Meta (Facebook, Instagram, WhatsApp)",TREs,Facebook,nome da parte,2
 2026,"Meta (Facebook, Instagram, WhatsApp)",TREs,Facebook,outra parte do processo,6
@@ -42,4 +42,4 @@ ano,grupo,instancia,servico,identificado_por,processos
 2026,"Meta (Facebook, Instagram, WhatsApp)",TSE,não identificado,,19
 2026,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,Instagram,nome da parte,1
 2026,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,Instagram,outra parte do processo,1
-2026,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,não identificado,,38
+2026,"Meta (Facebook, Instagram, WhatsApp)",Zonas eleitorais,não identificado,,37
