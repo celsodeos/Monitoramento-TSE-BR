@@ -7903,7 +7903,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] G3nYfnVFTxI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-17"
  },
  "G5wAyMzh690": {
@@ -16204,7 +16204,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] XXnAN5VWJZw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-17"
  },
  "XYPjW0Jaj8Y": {
@@ -18316,7 +18316,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] bOf_04dRDPk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
+  "tentativas": 4,
   "visto": "2026-12-17"
  },
  "bRlnN4jM67M": {
@@ -19658,7 +19658,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] eauaDIvamcI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-17"
  },
  "ebbcXXeQxeA": {
@@ -22895,8 +22895,9 @@
  "ltVjqs8T7QA": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] ltVjqs8T7QA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-17"
  },
  "luRlNlp7aNQ": {
