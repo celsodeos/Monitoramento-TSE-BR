@@ -7903,7 +7903,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] G3nYfnVFTxI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
+  "tentativas": 4,
   "visto": "2026-12-17"
  },
  "G5wAyMzh690": {
@@ -19658,7 +19658,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] eauaDIvamcI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
+  "tentativas": 4,
   "visto": "2026-12-17"
  },
  "ebbcXXeQxeA": {
@@ -22262,6 +22262,13 @@
   "tentativas": 2,
   "visto": "2026-11-05"
  },
+ "ka4IHxUstEw": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-17"
+ },
  "kb6GuJYHR50": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-27",
@@ -22827,6 +22834,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "lkhGgd8n4pY": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] lkhGgd8n4pY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-17"
+ },
  "lmlQjJVTngo": {
   "canal": "CNN Brasil",
   "data": "2026-10-27",
@@ -22897,7 +22912,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ltVjqs8T7QA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-17"
  },
  "luRlNlp7aNQ": {
@@ -28329,8 +28344,9 @@
  "xCgqbeMtftk": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] xCgqbeMtftk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-17"
  },
  "xDhxOahesow": {
@@ -29157,6 +29173,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-29"
+ },
+ "zDEBvAZYMzg": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-17"
  },
  "zDG1bCZyx5M": {
   "canal": "UOL",
