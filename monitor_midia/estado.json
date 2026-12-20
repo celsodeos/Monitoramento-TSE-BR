@@ -6327,7 +6327,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-19"
+  "visto": "2026-12-20"
  },
  "CaELEehdGM8": {
   "canal": "CNN Brasil",
@@ -7910,8 +7910,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] G3nYfnVFTxI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
-  "visto": "2026-12-18"
+  "tentativas": 7,
+  "visto": "2026-12-20"
  },
  "G5wAyMzh690": {
   "canal": "ICL Notícias",
@@ -11199,7 +11199,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-19"
+  "visto": "2026-12-20"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -22274,8 +22274,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ka4IHxUstEw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-19"
+  "tentativas": 6,
+  "visto": "2026-12-20"
  },
  "kb6GuJYHR50": {
   "canal": "Reinaldo Azevedo",
@@ -22289,7 +22289,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-19"
+  "visto": "2026-12-20"
  },
  "kbSbncJ8jc0": {
   "canal": "CNN Brasil",
@@ -22927,8 +22927,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ltVjqs8T7QA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-18"
+  "tentativas": 5,
+  "visto": "2026-12-20"
  },
  "luRlNlp7aNQ": {
   "canal": "Reinaldo Azevedo",
@@ -23420,8 +23420,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] n7F3kf21E3c: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-19"
+  "tentativas": 6,
+  "visto": "2026-12-20"
  },
  "n7cLEYg-dZ4": {
   "canal": "UOL",
@@ -29181,7 +29181,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-19"
+  "visto": "2026-12-20"
  },
  "zAApkPHX0Dk": {
   "canal": "UOL",
@@ -29202,8 +29202,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] zDEBvAZYMzg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
-  "visto": "2026-12-19"
+  "tentativas": 7,
+  "visto": "2026-12-20"
  },
  "zDG1bCZyx5M": {
   "canal": "UOL",
