@@ -6755,8 +6755,9 @@
  "Ca2npNP760I": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] Ca2npNP760I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-21"
  },
  "CaELEehdGM8": {
@@ -7400,9 +7401,9 @@
  "DsgoRSXMwYU": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] DsgoRSXMwYU: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] DsgoRSXMwYU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
+  "tentativas": 7,
   "visto": "2026-12-21"
  },
  "DstT-ALci6U": {
@@ -17142,9 +17143,9 @@
  "XXnAN5VWJZw": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] XXnAN5VWJZw: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] XXnAN5VWJZw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
+  "tentativas": 7,
   "visto": "2026-12-21"
  },
  "XYPjW0Jaj8Y": {
@@ -19356,9 +19357,9 @@
  "bOf_04dRDPk": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] bOf_04dRDPk: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] bOf_04dRDPk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 7,
+  "tentativas": 8,
   "visto": "2026-12-21"
  },
  "bRlnN4jM67M": {
@@ -30909,8 +30910,9 @@
  "zA-05QzxsGc": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] zA-05QzxsGc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-21"
  },
  "zAApkPHX0Dk": {
