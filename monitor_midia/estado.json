@@ -228,6 +228,14 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "-STqj2X9yns": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] -STqj2X9yns: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "-S_wES3Kt_A": {
   "canal": "CNN Brasil",
   "data": "2026-10-27",
@@ -427,8 +435,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -oII12eiM5E: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "-s15mEx_Xsw": {
   "canal": "UOL",
@@ -601,8 +609,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 0AFLycOEfug: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "0B2admw2mY4": {
   "canal": "CNN Brasil",
@@ -1275,8 +1283,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 1KyhzYhlhzA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-20"
+  "tentativas": 5,
+  "visto": "2026-12-21"
  },
  "1Lh2P3gz8dE": {
   "canal": "Reinaldo Azevedo",
@@ -1507,7 +1515,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "1kcGMPA7N9s": {
   "canal": "CNN Brasil",
@@ -2087,8 +2095,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 39-IIKSUfQg: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "3A3Zp8RWkvg": {
   "canal": "CNN Brasil",
@@ -2173,6 +2181,14 @@
   "status": "ok",
   "tentativas": 3,
   "visto": "2026-10-30"
+ },
+ "3MQWnSYebUE": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 3MQWnSYebUE: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "3OKuNzFkAyk": {
   "canal": "GloboNews",
@@ -2309,8 +2325,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 3dH4ZDJ6ZtU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "3dQ3hLoo2Qw": {
   "canal": "CNN Brasil",
@@ -2396,7 +2412,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "3oo6UBDgulk": {
   "canal": "Jovem Pan News",
@@ -2526,8 +2542,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 49-9C5EUjgE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "497sOrhO1VY": {
   "canal": "CNN Brasil",
@@ -2730,8 +2746,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 4QtkWr7xRGU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "4S7b47zEtYI": {
   "canal": "UOL",
@@ -2790,6 +2806,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-26"
+ },
+ "4ZYscDhSXAw": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 4ZYscDhSXAw: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "4Zepi2ZapDk": {
   "canal": "CNN Brasil",
@@ -2913,6 +2937,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "4oDfIwQjMjc": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 4oDfIwQjMjc: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "4ojgAwCzIn0": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-31",
@@ -3004,7 +3036,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "50KeZhMqatw": {
   "canal": "ICL Notícias",
@@ -3067,8 +3099,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 59pG_4nzZHE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "5AhZ2B_NT68": {
   "canal": "CNN Brasil",
@@ -3311,8 +3343,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 5iqKui24KGs: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "5jQmBzrxNEI": {
   "canal": "Jovem Pan News",
@@ -3361,8 +3393,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 5pn41sgdYlk: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "5qLvtjhJorE": {
   "canal": "UOL",
@@ -3491,8 +3523,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 6391BmSCP_w: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "642f38uacnE": {
   "canal": "Jovem Pan News",
@@ -3685,8 +3717,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 6U-S8ibvD5c: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "6U9tcx9bo9k": {
   "canal": "CNN Brasil",
@@ -3896,8 +3928,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 6w8kweTip3Y: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "6xXmDTr4CXo": {
   "canal": "Reinaldo Azevedo",
@@ -3911,8 +3943,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 6xx03p7znOI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "6zRrubViXDo": {
   "canal": "Reinaldo Azevedo",
@@ -4174,8 +4206,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 7_GEOICgr6c: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "7bB3-bNv_rA": {
   "canal": "GloboNews",
@@ -4691,16 +4723,16 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 8h3qnvP7x_Y: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "8i4Zo4LvEQ0": {
   "canal": "UOL",
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 8i4Zo4LvEQ0: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "8ic4BGudUIo": {
   "canal": "UOL",
@@ -4856,6 +4888,13 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "9-bpVXmi6Hw": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
+ },
  "906qHNOtuBo": {
   "canal": "UOL",
   "data": "",
@@ -4992,8 +5031,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 9DwcshtNdTA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "9ElNkGRDrjo": {
   "canal": "Reinaldo Azevedo",
@@ -5589,8 +5628,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] AWobx_MBvMA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "AZKHoFK2RTY": {
   "canal": "UOL",
@@ -5907,7 +5946,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "B3ZDKCXmfRA": {
   "canal": "UOL",
@@ -6058,16 +6097,16 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] BNQEBJePI4o: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "BO5uORj2JN0": {
   "canal": "UOL",
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] BO5uORj2JN0: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "BOBhqm1Ng28": {
   "canal": "Jovem Pan News",
@@ -6698,6 +6737,14 @@
   "tentativas": 1,
   "visto": "2026-11-05"
  },
+ "CX9-sxRdTAM": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] CX9-sxRdTAM: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "CYb4pa4e2e0": {
   "canal": "Jovem Pan News",
   "data": "2026-10-26",
@@ -6710,7 +6757,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "CaELEehdGM8": {
   "canal": "CNN Brasil",
@@ -6961,6 +7008,14 @@
   "tentativas": 1,
   "visto": "2026-12-20"
  },
+ "D89Hxx92JaA": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] D89Hxx92JaA: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "D9jANt4b1l4": {
   "canal": "Jovem Pan News",
   "data": "2026-10-29",
@@ -7137,8 +7192,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DTjwyl3Pqq4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "DVZzb78sltg": {
   "canal": "Reinaldo Azevedo",
@@ -7211,6 +7266,13 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "Ddbv09MebrE": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
+ },
  "DeaHSiitJxQ": {
   "canal": "Jovem Pan News",
   "data": "2026-11-03",
@@ -7252,8 +7314,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DiEyFJOUqfI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "Diad0Jmr8Vc": {
   "canal": "Reinaldo Azevedo",
@@ -7274,8 +7336,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DkfZcK2TP0g: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-20"
+  "tentativas": 5,
+  "visto": "2026-12-21"
  },
  "DlFjqWJlvyg": {
   "canal": "CNN Brasil",
@@ -7340,8 +7402,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] DsgoRSXMwYU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-20"
+  "tentativas": 6,
+  "visto": "2026-12-21"
  },
  "DstT-ALci6U": {
   "canal": "Reinaldo Azevedo",
@@ -7585,8 +7647,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] EPZCFHBaNKE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "EPw8ZKqTbSg": {
   "canal": "Reinaldo Azevedo",
@@ -7701,16 +7763,16 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Ek0lT-isgk8: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "EkiolGeO7CU": {
   "canal": "UOL",
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] EkiolGeO7CU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "El1uDFng_5k": {
   "canal": "UOL",
@@ -7911,6 +7973,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "FFZyKjqp2Ks": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] FFZyKjqp2Ks: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "FFw0psHWaNc": {
   "canal": "UOL",
@@ -8611,8 +8681,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] GPfcIYjgjjM: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "GPsrC5eOrBo": {
   "canal": "CNN Brasil",
@@ -9027,7 +9097,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "HU_yxPEXNk0": {
   "canal": "Jovem Pan News",
@@ -9035,6 +9105,14 @@
   "status": "agendado",
   "tentativas": 0,
   "visto": "2026-11-05"
+ },
+ "HV4__ZPjU4g": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] HV4__ZPjU4g: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "HY4hHWEezc8": {
   "canal": "ICL Notícias",
@@ -9167,8 +9245,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Hg_L-I8o-qg: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "HhN2DO2Osg4": {
   "canal": "Reinaldo Azevedo",
@@ -9255,8 +9333,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] HsYT94wA0BM: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "HuQouDzM0lM": {
   "canal": "UOL",
@@ -9554,15 +9632,15 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] IY0MF_Zyo-c: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "I_GYarbfYqU": {
   "canal": "CNN Brasil",
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "IaIEpacsXIM": {
   "canal": "Jovem Pan News",
@@ -9591,8 +9669,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] IdFxpgGjVnU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "Idve7xv7kBg": {
   "canal": "UOL",
@@ -9698,8 +9776,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] IpILty9Ez8k: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "IpSk7_NM1DM": {
   "canal": "UOL",
@@ -9907,8 +9985,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] J8JAArr3Pc4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-20"
+  "tentativas": 5,
+  "visto": "2026-12-21"
  },
  "JAeM7eWkQGI": {
   "canal": "CNN Brasil",
@@ -10087,8 +10165,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] JP7aQYEjovA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "JPwCkiPH0WM": {
   "canal": "UOL",
@@ -10694,8 +10772,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] KX-b7cVABs4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "KXL2XAaTOCI": {
   "canal": "Jovem Pan News",
@@ -10882,8 +10960,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] KvPnGUeBBLo: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "KvoTAJy4lb8": {
   "canal": "CNN Brasil",
@@ -11840,7 +11918,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -11875,8 +11953,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] N2flegBaJyw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-20"
+  "tentativas": 6,
+  "visto": "2026-12-21"
  },
  "N37Ur2uU0xo": {
   "canal": "UOL",
@@ -12456,7 +12534,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "OFTl9zSFHXM": {
   "canal": "CNN Brasil",
@@ -12913,8 +12991,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] PEbrcAHamJU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "PEi0uZFxbyc": {
   "canal": "UOL",
@@ -13314,8 +13392,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Q3yVCQl0WM0: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "Q4uarpRdYLI": {
   "canal": "Reinaldo Azevedo",
@@ -13351,8 +13429,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] QBxs9ZBM-CM: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "QCVwN7eEoYk": {
   "canal": "CNN Brasil",
@@ -13473,7 +13551,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "QXbFkhoOohc": {
   "canal": "Jovem Pan News",
@@ -13551,9 +13629,10 @@
  "Qj2wYhod2ME": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-20"
+  "erro": "DownloadError: ERROR: [youtube] Qj2wYhod2ME: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "QjbgAiCQjJM": {
   "canal": "CNN Brasil",
@@ -14045,6 +14124,13 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "Rk31IQqTs58": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
+ },
  "RkWEx4sS1CA": {
   "canal": "GloboNews",
   "data": "2026-10-24",
@@ -14223,8 +14309,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] SDdovgIe4ZI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "SDqH6FF8XzA": {
   "canal": "GloboNews",
@@ -14451,8 +14537,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] SaTGZ4bqVFI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "SacVhrysrLg": {
   "canal": "UOL",
@@ -14652,6 +14738,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "T1J6crmH_p8": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] T1J6crmH_p8: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "T1lk5S9oVqs": {
   "canal": "Jovem Pan News",
@@ -15179,8 +15273,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] U3brvJOY7ag: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "U49P37xtgHI": {
   "canal": "Reinaldo Azevedo",
@@ -15544,8 +15638,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] UiqcJ-sv-YA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "UlQPdyImVRg": {
   "canal": "Jovem Pan News",
@@ -15560,8 +15654,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] UnDlGMJ_6-U: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "UpBKZEyNeXk": {
   "canal": "CNN Brasil",
@@ -15944,6 +16038,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "VUN9ECVLG_U": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] VUN9ECVLG_U: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "VUbd3e5yCJs": {
   "canal": "CNN Brasil",
   "data": "2026-10-29",
@@ -16262,9 +16364,10 @@
  "W5B9SofMDTw": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-20"
+  "erro": "DownloadError: ERROR: [youtube] W5B9SofMDTw: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "W5W4dY06T8c": {
   "canal": "Reinaldo Azevedo",
@@ -16280,6 +16383,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-19"
+ },
+ "W7eV5j4Zn7Q": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] W7eV5j4Zn7Q: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "W7hER3_HJtc": {
   "canal": "CNN Brasil",
@@ -16421,8 +16532,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] WRZExsJYErQ: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "WRfcfbEmgxE": {
   "canal": "ICL Notícias",
@@ -16460,6 +16571,13 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-19"
+ },
+ "WUnBXF9-Mxc": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
  },
  "WWURAyQS5x8": {
   "canal": "Jovem Pan News",
@@ -16578,7 +16696,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "WhFvO8YisY0": {
   "canal": "UOL",
@@ -16716,6 +16834,14 @@
   "tentativas": 1,
   "visto": "2026-11-05"
  },
+ "Wz2_dWXches": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Wz2_dWXches: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "X-iB4P-36-A": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -16744,8 +16870,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] X0q6l_sHd-Q: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "X1E4ZyouiUM": {
   "canal": "Reinaldo Azevedo",
@@ -17018,8 +17144,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] XXnAN5VWJZw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-20"
+  "tentativas": 6,
+  "visto": "2026-12-21"
  },
  "XYPjW0Jaj8Y": {
   "canal": "UOL",
@@ -17247,8 +17373,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] XzjWymQ6AzI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "Y-RRNJRAaxw": {
   "canal": "UOL",
@@ -17633,8 +17759,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] YoIhHRUO1nw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "Yoq2cBzzhbM": {
   "canal": "UOL",
@@ -17749,7 +17875,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "Z2I_B4oQG2M": {
   "canal": "UOL",
@@ -17847,6 +17973,13 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "ZN2STHwvjc4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
+ },
  "ZNrNfPrL2Ds": {
   "canal": "UOL",
   "data": "",
@@ -17933,7 +18066,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -18055,6 +18188,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-28"
+ },
+ "Zp-mLFk2yc4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Zp-mLFk2yc4: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "Zp1rhzgXy9Q": {
   "canal": "Jovem Pan News",
@@ -18190,8 +18331,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] _8AADmkptEM: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "_9hgst4xhLU": {
   "canal": "UOL",
@@ -18444,8 +18585,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] _jzIFv2Ahgo: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "_nB8z0IviXU": {
   "canal": "UOL",
@@ -18601,8 +18742,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] a6DxI9rw8eU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "a6lpvS0KGdQ": {
   "canal": "UOL",
@@ -19217,8 +19358,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] bOf_04dRDPk: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 6,
-  "visto": "2026-12-20"
+  "tentativas": 7,
+  "visto": "2026-12-21"
  },
  "bRlnN4jM67M": {
   "canal": "UOL",
@@ -19411,8 +19552,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] bmG-O48eBac: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "boAVmFxRHDc": {
   "canal": "Jovem Pan News",
@@ -19932,8 +20073,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] d08awqbnRMU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "d2Eo1_-XrEg": {
   "canal": "UOL",
@@ -20043,8 +20184,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] dFimg6XEso4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "dGrBS2sZRLU": {
   "canal": "Jovem Pan News",
@@ -20081,7 +20222,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "dNJ74mOdJAA": {
   "canal": "Jovem Pan News",
@@ -20339,8 +20480,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] dvilXWWOhbI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "dvrSQMdC5RU": {
   "canal": "UOL",
@@ -20368,8 +20509,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] dxZm5m7A7dw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "e-MLr-oU_Zg": {
   "canal": "CNN Brasil",
@@ -20527,8 +20668,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] eKpQyXu4qos: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "eLU4aocA2wM": {
   "canal": "Reinaldo Azevedo",
@@ -20591,7 +20732,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "eZTPu70aqUM": {
   "canal": "UOL",
@@ -20621,8 +20762,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] eauaDIvamcI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 7,
-  "visto": "2026-12-20"
+  "tentativas": 8,
+  "visto": "2026-12-21"
  },
  "ebbcXXeQxeA": {
   "canal": "UOL",
@@ -20806,8 +20947,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] evuxGKs7hlc: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "ewwJgex_lUM": {
   "canal": "CNN Brasil",
@@ -20958,8 +21099,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] fFIyLov6zWU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "fFmCe-ElBZ8": {
   "canal": "CNN Brasil",
@@ -21010,8 +21151,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] fJbjpPVO1d0: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "fKfhqpAtyPQ": {
   "canal": "Jovem Pan News",
@@ -21061,7 +21202,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "fTRUA07FD5Y": {
   "canal": "UOL",
@@ -21124,8 +21265,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] fXXY5nTBEOY: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "fY3dFBIMM-k": {
   "canal": "UOL",
@@ -21428,8 +21569,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] g3s5BEbnWyw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "g63JN5XWgk8": {
   "canal": "Reinaldo Azevedo",
@@ -21458,8 +21599,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] g7AgLYTrtpE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "g8NzOnABmkE": {
   "canal": "CNN Brasil",
@@ -21835,10 +21976,10 @@
  "h2fyntPjIXI": {
   "canal": "CNN Brasil",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] h2fyntPjIXI: O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] h2fyntPjIXI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "h3aT9Mbm8t4": {
   "canal": "CNN Brasil",
@@ -22075,6 +22216,14 @@
   "tentativas": 1,
   "visto": "2026-11-04"
  },
+ "hgkuYIHdot8": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] hgkuYIHdot8: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "him64EY2U7k": {
   "canal": "UOL",
   "data": "",
@@ -22277,8 +22426,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] i4tcj0KpGd4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "i66muP-YIhE": {
   "canal": "Jovem Pan News",
@@ -22467,9 +22616,10 @@
  "iaJv-5bOgQs": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-20"
+  "erro": "DownloadError: ERROR: [youtube] iaJv-5bOgQs: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "ibNYl7gpT_0": {
   "canal": "GloboNews",
@@ -22720,8 +22870,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] jAOauZ7Idb8: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "jAmszf8W32U": {
   "canal": "CNN Brasil",
@@ -22804,6 +22954,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-16"
+ },
+ "jHLpR9FC3WU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] jHLpR9FC3WU: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "jHUXUE7qsC0": {
   "canal": "CNN Brasil",
@@ -23065,8 +23223,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] jsnEgzHDov8: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "jvHNTwbm7-c": {
   "canal": "UOL",
@@ -23101,7 +23259,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "jyQkxfkL1EI": {
   "canal": "Jovem Pan News",
@@ -23122,7 +23280,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "k1GlKWeZuOQ": {
   "canal": "Jovem Pan News",
@@ -23327,6 +23485,14 @@
   "tentativas": 1,
   "visto": "2026-12-15"
  },
+ "kO-yGLuYkwc": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] kO-yGLuYkwc: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "kRDa5_sN_wc": {
   "canal": "Jovem Pan News",
   "data": "2026-10-24",
@@ -23433,7 +23599,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "kbSbncJ8jc0": {
   "canal": "CNN Brasil",
@@ -23701,8 +23867,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] lCe62D44Wj0: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "lD1-QVKclzE": {
   "canal": "UOL",
@@ -23827,6 +23993,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "lQjU4ZlCEK4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] lQjU4ZlCEK4: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "lR9FxZjNc54": {
   "canal": "Jovem Pan News",
@@ -24072,8 +24246,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] ltVjqs8T7QA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 7,
-  "visto": "2026-12-20"
+  "tentativas": 8,
+  "visto": "2026-12-21"
  },
  "luRlNlp7aNQ": {
   "canal": "Reinaldo Azevedo",
@@ -24344,6 +24518,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "mUc-RiwD3Y8": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] mUc-RiwD3Y8: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "mW6TbaaWVZY": {
   "canal": "UOL",
   "data": "2026-11-04",
@@ -24531,8 +24713,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] n-8lXEoRN8I: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "n1HJxEWGJnY": {
   "canal": "Reinaldo Azevedo",
@@ -24553,8 +24735,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] n3fkb4I9Igo: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "n3pKkCXHIjw": {
   "canal": "UOL",
@@ -24619,8 +24801,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] nAn7YpdRz-k: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "nAsHWdnX024": {
   "canal": "UOL",
@@ -25126,10 +25308,10 @@
  "o6Awvd6HpQE": {
   "canal": "Jovem Pan News",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] o6Awvd6HpQE: O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] o6Awvd6HpQE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "o6Z6Ax_XVsY": {
   "canal": "CNN Brasil",
@@ -25340,7 +25522,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "oVdVuMA3VWo": {
   "canal": "CNN Brasil",
@@ -26534,8 +26716,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] qnquWhhjOBI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "qpFCqWdx5WA": {
   "canal": "CNN Brasil",
@@ -26575,9 +26757,10 @@
  "qrrgIERX0yk": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-20"
+  "erro": "DownloadError: ERROR: [youtube] qrrgIERX0yk: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "qsl_YwokmiQ": {
   "canal": "CNN Brasil",
@@ -26640,8 +26823,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] qz8hHk3jUlk: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "r-1HZrWe1So": {
   "canal": "Jovem Pan News",
@@ -26773,8 +26956,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] rBLNdZwY2cw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "rBsdvj_dYto": {
   "canal": "Jovem Pan News",
@@ -26934,6 +27117,14 @@
   "tentativas": 1,
   "visto": "2026-11-23"
  },
+ "rVA-Gr-lR5o": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] rVA-Gr-lR5o: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "rVMTQ5BsYag": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-23",
@@ -27052,8 +27243,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] rgxM9XBmsgo: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "rhPAqM5QnOg": {
   "canal": "Jovem Pan News",
@@ -27626,8 +27817,16 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] sjxidG_fS9I: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
+  "tentativas": 2,
+  "visto": "2026-12-21"
+ },
+ "skRRrsMa7pU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] skRRrsMa7pU: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
   "tentativas": 1,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "skayvgb9oRw": {
   "canal": "GloboNews",
@@ -28207,6 +28406,13 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "tmqE3pfFAx0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-21"
+ },
  "tnkyeJ2jlik": {
   "canal": "ICL Notícias",
   "data": "2026-10-28",
@@ -28363,6 +28569,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "u7o6mDm21MQ": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] u7o6mDm21MQ: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "u8d_LW7cchA": {
   "canal": "CNN Brasil",
   "data": "",
@@ -28483,7 +28697,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "uN07xqKjV_A": {
   "canal": "CNN Brasil",
@@ -28540,8 +28754,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] uSbLWOrnpk8: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "uTnbUZiCTf4": {
   "canal": "Jovem Pan News",
@@ -28607,6 +28821,14 @@
   "tentativas": 1,
   "visto": "2026-10-24"
  },
+ "uZENvCliNn0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] uZENvCliNn0: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
+ },
  "ubJ7KJbVro4": {
   "canal": "CNN Brasil",
   "data": "2026-10-31",
@@ -28648,7 +28870,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "udE_d9IeNF0": {
   "canal": "UOL",
@@ -28691,7 +28913,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "uhrkisXRlU8": {
   "canal": "Jovem Pan News",
@@ -28735,8 +28957,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] usmmbDK7NiU: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "uuPo8aIsW2c": {
   "canal": "Reinaldo Azevedo",
@@ -28892,8 +29114,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] vJQhILqhgQA: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "vJSmDNwKq8s": {
   "canal": "CNN Brasil",
@@ -28942,8 +29164,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] vPaSYR4-4P8: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "vQk-VXmdQdI": {
   "canal": "Reinaldo Azevedo",
@@ -29121,8 +29343,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] viYuqewh7zw: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "vixOEnXf5GE": {
   "canal": "Jovem Pan News",
@@ -29157,9 +29379,10 @@
  "vjvPhviq7_w": {
   "canal": "Jovem Pan News",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-20"
+  "erro": "DownloadError: ERROR: [youtube] vjvPhviq7_w: Vídeo indisponível. O conteúdo não está disponível.",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-21"
  },
  "vkJbgcG0ZqA": {
   "canal": "UOL",
@@ -29260,8 +29483,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] w3FFiKvyBaE: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "w3vVPMZUZTk": {
   "canal": "Jovem Pan News",
@@ -29413,8 +29636,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] wKuuubMSc5o: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "wMYl8ex_GxY": {
   "canal": "Reinaldo Azevedo",
@@ -29484,8 +29707,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] wYXk17XPRPo: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "wYtrKIURmo4": {
   "canal": "Reinaldo Azevedo",
@@ -29721,8 +29944,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] wxgtgNPNvc4: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-20"
+  "tentativas": 2,
+  "visto": "2026-12-21"
  },
  "wyEa1zqAqb0": {
   "canal": "CNN Brasil",
@@ -29743,8 +29966,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] x-Yspz_fxLI: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "x00r8rGV6gk": {
   "canal": "CNN Brasil",
@@ -30286,8 +30509,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] yDeFlPqH1DY: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-20"
+  "tentativas": 6,
+  "visto": "2026-12-21"
  },
  "yEl0at4z2xU": {
   "canal": "CNN Brasil",
@@ -30652,8 +30875,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] z3CJ4EyHfwY: Vídeo indisponível. O conteúdo não está disponível.",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-20"
+  "tentativas": 3,
+  "visto": "2026-12-21"
  },
  "z3qYJJW206w": {
   "canal": "Reinaldo Azevedo",
@@ -30688,7 +30911,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "zAApkPHX0Dk": {
   "canal": "UOL",
