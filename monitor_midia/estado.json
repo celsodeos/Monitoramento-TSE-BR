@@ -168,7 +168,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -MEJ3NhXw-E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-22"
  },
  "-MEMxBRo2J0": {
@@ -1413,8 +1413,9 @@
  "1ZffPIWo8H8": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] 1ZffPIWo8H8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-22"
  },
  "1ZtyaePjZ2Y": {
@@ -1798,6 +1799,13 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-19"
+ },
+ "2PCOnurk_Vk": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-22"
  },
  "2PcI9iA9e00": {
   "canal": "Reinaldo Azevedo",
@@ -6524,7 +6532,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-16"
+  "visto": "2026-12-22"
  },
  "C2t3fJUD77c": {
   "canal": "Reinaldo Azevedo",
@@ -12852,8 +12860,9 @@
  "OtmimZ3xXyg": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] OtmimZ3xXyg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-22"
  },
  "OuzAxwainjA": {
@@ -13954,7 +13963,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] RJB0gRTH2pk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-22"
  },
  "RJtE_QO9hSA": {
@@ -29106,6 +29115,13 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "v9gqUBpUSqs": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-22"
+ },
  "vA7EnT5HtXc": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-23",
@@ -30571,7 +30587,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] yJeixry0-mg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-22"
  },
  "yJgxf-hsKqg": {
