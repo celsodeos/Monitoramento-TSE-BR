@@ -168,7 +168,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -MEJ3NhXw-E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
+  "tentativas": 6,
   "visto": "2026-12-26"
  },
  "-MEMxBRo2J0": {
@@ -373,6 +373,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-16"
+ },
+ "-eTFtYHMUyU": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] -eTFtYHMUyU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-26"
  },
  "-efWzrP91Pc": {
   "canal": "Reinaldo Azevedo",
@@ -6996,10 +7004,10 @@
  "Ca2npNP760I": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] Ca2npNP760I: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] Ca2npNP760I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-25"
+  "tentativas": 4,
+  "visto": "2026-12-26"
  },
  "CaELEehdGM8": {
   "canal": "CNN Brasil",
@@ -24379,10 +24387,10 @@
  "kbMRniR_dBk": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] kbMRniR_dBk: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] kbMRniR_dBk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-25"
+  "tentativas": 4,
+  "visto": "2026-12-26"
  },
  "kbSbncJ8jc0": {
   "canal": "CNN Brasil",
@@ -31913,10 +31921,10 @@
  "zA-05QzxsGc": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] zA-05QzxsGc: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] zA-05QzxsGc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-25"
+  "tentativas": 5,
+  "visto": "2026-12-26"
  },
  "zAApkPHX0Dk": {
   "canal": "UOL",
