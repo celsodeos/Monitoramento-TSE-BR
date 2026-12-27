@@ -168,8 +168,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -MEJ3NhXw-E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 7,
-  "visto": "2026-12-26"
+  "tentativas": 8,
+  "visto": "2026-12-27"
  },
  "-MEMxBRo2J0": {
   "canal": "CNN Brasil",
@@ -2021,7 +2021,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-26"
+  "visto": "2026-12-27"
  },
  "2gkp46xUACM": {
   "canal": "UOL",
@@ -7006,8 +7006,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Ca2npNP760I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-26"
+  "tentativas": 6,
+  "visto": "2026-12-27"
  },
  "CaELEehdGM8": {
   "canal": "CNN Brasil",
@@ -16653,7 +16653,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-26"
+  "visto": "2026-12-27"
  },
  "VjDarVk1-no": {
   "canal": "UOL",
@@ -22648,7 +22648,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-26"
+  "visto": "2026-12-27"
  },
  "gyZnsY_8dQM": {
   "canal": "Reinaldo Azevedo",
@@ -24397,8 +24397,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] kbMRniR_dBk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 5,
-  "visto": "2026-12-26"
+  "tentativas": 6,
+  "visto": "2026-12-27"
  },
  "kbSbncJ8jc0": {
   "canal": "CNN Brasil",
@@ -31926,13 +31926,21 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "z8iyakW83k0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] z8iyakW83k0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-27"
+ },
  "zA-05QzxsGc": {
   "canal": "ICL Notícias",
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] zA-05QzxsGc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
-  "visto": "2026-12-26"
+  "tentativas": 7,
+  "visto": "2026-12-27"
  },
  "zAApkPHX0Dk": {
   "canal": "UOL",
