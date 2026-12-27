@@ -2792,6 +2792,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "4ILmqOzgUd8": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 4ILmqOzgUd8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-27"
+ },
  "4IY1NJAKNAU": {
   "canal": "CNN Brasil",
   "data": "",
@@ -7006,7 +7014,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] Ca2npNP760I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
+  "tentativas": 7,
   "visto": "2026-12-27"
  },
  "CaELEehdGM8": {
@@ -24397,7 +24405,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] kbMRniR_dBk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 6,
+  "tentativas": 7,
   "visto": "2026-12-27"
  },
  "kbSbncJ8jc0": {
@@ -31466,6 +31474,14 @@
   "tentativas": 1,
   "visto": "2026-10-31"
  },
+ "y4PtQlELSFI": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] y4PtQlELSFI: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-27"
+ },
  "y5I6PAt45Ww": {
   "canal": "UOL",
   "data": "2026-10-28",
@@ -31939,7 +31955,7 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] zA-05QzxsGc: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 7,
+  "tentativas": 8,
   "visto": "2026-12-27"
  },
  "zAApkPHX0Dk": {
