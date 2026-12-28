@@ -272,6 +272,13 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "-WGSI_DjVP8": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-28"
+ },
  "-WiJNl6j2PI": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-23",
@@ -2019,8 +2026,9 @@
  "2g5L_y_feEk": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-28"
  },
  "2gkp46xUACM": {
@@ -9216,6 +9224,14 @@
   "tentativas": 1,
   "visto": "2026-11-01"
  },
+ "GvzZyF4UFkU": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] GvzZyF4UFkU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-28"
+ },
  "Gz6eHwkjWbs": {
   "canal": "GloboNews",
   "data": "2026-11-05",
@@ -12302,7 +12318,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-23"
+  "visto": "2026-12-28"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -16683,8 +16699,9 @@
  "VgUPKcOJw_E": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-28"
  },
  "VjDarVk1-no": {
@@ -22686,8 +22703,9 @@
  "gxw4QnRV2Js": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
+  "erro": "DownloadError: ERROR: [youtube] gxw4QnRV2Js: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
   "visto": "2026-12-28"
  },
  "gyZnsY_8dQM": {
@@ -23115,6 +23133,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "hvGNDiWA3RM": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-28"
  },
  "hxX2vdVWBKw": {
   "canal": "Jovem Pan News",
@@ -25430,7 +25455,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-16"
+  "visto": "2026-12-28"
  },
  "mXxxGeJsKtA": {
   "canal": "CNN Brasil",
@@ -28037,6 +28062,14 @@
   "tentativas": 1,
   "visto": "2026-11-22"
  },
+ "rPT2fbCX0sw": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] rPT2fbCX0sw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-28"
+ },
  "rRZYM-wuz5I": {
   "canal": "UOL",
   "data": "2026-10-24",
@@ -29657,6 +29690,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-03"
+ },
+ "uHfJ3OxWsDw": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-28"
  },
  "uJq1TbnFZvg": {
   "canal": "Reinaldo Azevedo",
