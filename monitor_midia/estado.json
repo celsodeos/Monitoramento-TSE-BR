@@ -2021,7 +2021,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-27"
+  "visto": "2026-12-28"
  },
  "2gkp46xUACM": {
   "canal": "UOL",
@@ -6479,6 +6479,14 @@
   "tentativas": 3,
   "visto": "2026-11-26"
  },
+ "BXQczUXQyrY": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] BXQczUXQyrY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-28"
+ },
  "BZA6x-LfhnQ": {
   "canal": "CNN Brasil",
   "data": "2026-10-26",
@@ -8129,8 +8137,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] EwtM8I_srls: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-27"
+  "tentativas": 2,
+  "visto": "2026-12-28"
  },
  "ExI320Xzb08": {
   "canal": "ICL Notícias",
@@ -14343,6 +14351,14 @@
   "tentativas": 1,
   "visto": "2026-11-05"
  },
+ "RFe-Jwpmrps": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] RFe-Jwpmrps: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-28"
+ },
  "RFlpw-HNDyo": {
   "canal": "Jovem Pan News",
   "data": "2026-10-27",
@@ -16669,7 +16685,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-27"
+  "visto": "2026-12-28"
  },
  "VjDarVk1-no": {
   "canal": "UOL",
@@ -20348,8 +20364,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] c6OgPEEkk3Y: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-27"
+  "tentativas": 2,
+  "visto": "2026-12-28"
  },
  "c7r9AkbPyAQ": {
   "canal": "CNN Brasil",
@@ -22672,7 +22688,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-27"
+  "visto": "2026-12-28"
  },
  "gyZnsY_8dQM": {
   "canal": "Reinaldo Azevedo",
@@ -24576,8 +24592,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] kxYN8NHaf-I: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-27"
+  "tentativas": 2,
+  "visto": "2026-12-28"
  },
  "kyVZ9RkKADk": {
   "canal": "UOL",
