@@ -291,9 +291,9 @@
  "-WGSI_DjVP8": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-29"
  },
  "-WiJNl6j2PI": {
@@ -2125,9 +2125,9 @@
  "2g5L_y_feEk": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-29"
  },
  "2gkp46xUACM": {
@@ -4018,6 +4018,13 @@
   "erro": "DownloadError: ERROR: [youtube] 6JLmWzFRU0U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
   "tentativas": 1,
+  "visto": "2026-12-29"
+ },
+ "6KSVwcyeFnU": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
   "visto": "2026-12-29"
  },
  "6NGKSa3zNnc": {
@@ -7286,6 +7293,13 @@
   "tentativas": 2,
   "visto": "2026-10-30"
  },
+ "CQOWr6PnXw4": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-29"
+ },
  "CSUEcXEsMvA": {
   "canal": "GloboNews",
   "data": "2026-11-04",
@@ -8005,7 +8019,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-16"
+  "visto": "2026-12-29"
  },
  "Dtvx05E-iGI": {
   "canal": "Reinaldo Azevedo",
@@ -9716,6 +9730,13 @@
   "tentativas": 1,
   "visto": "2026-11-04"
  },
+ "HI5UX6y9Db4": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-29"
+ },
  "HOlRyzx0MDo": {
   "canal": "ICL Notícias",
   "data": "",
@@ -9982,6 +10003,13 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-25"
+ },
+ "Hn5tGi1PgEE": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-29"
  },
  "HnAp-fJ4z74": {
   "canal": "CNN Brasil",
@@ -12704,8 +12732,7 @@
  "MzmWoFRc5LE": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] MzmWoFRc5LE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
-  "status": "erro",
+  "status": "agendado",
   "tentativas": 1,
   "visto": "2026-12-29"
  },
@@ -14873,6 +14900,13 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-25"
+ },
+ "RJ9Uu-X6DhU": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-29"
  },
  "RJB0gRTH2pk": {
   "canal": "ICL Notícias",
@@ -17225,9 +17259,9 @@
  "VgUPKcOJw_E": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
+  "tentativas": 3,
   "visto": "2026-12-29"
  },
  "VjDarVk1-no": {
@@ -23850,9 +23884,9 @@
  "hvGNDiWA3RM": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] hvGNDiWA3RM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "erro": "DownloadError: ERROR: [youtube] hvGNDiWA3RM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-29"
  },
  "hxX2vdVWBKw": {
@@ -26248,9 +26282,9 @@
  "mXRdjkSXaRg": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
+  "tentativas": 2,
   "visto": "2026-12-29"
  },
  "mXxxGeJsKtA": {
@@ -28695,6 +28729,13 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "r-z5WTE6PiA": {
+  "canal": "ICL Notícias",
+  "data": "",
+  "status": "agendado",
+  "tentativas": 0,
+  "visto": "2026-12-29"
+ },
  "r00ZxnEVMGk": {
   "canal": "CNN Brasil",
   "data": "",
@@ -30570,8 +30611,7 @@
  "uHfJ3OxWsDw": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] uHfJ3OxWsDw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
-  "status": "erro",
+  "status": "agendado",
   "tentativas": 1,
   "visto": "2026-12-29"
  },
