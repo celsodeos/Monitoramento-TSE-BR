@@ -106,6 +106,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "-DrbieBqavU": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] -DrbieBqavU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "-EXk9SvtC6A": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-24",
@@ -251,6 +259,14 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "-ScSSaLtsjQ": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] -ScSSaLtsjQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "-TY-0d9eMyo": {
   "canal": "UOL",
   "data": "2026-10-23",
@@ -275,9 +291,10 @@
  "-WGSI_DjVP8": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-28"
+  "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "-WiJNl6j2PI": {
   "canal": "Reinaldo Azevedo",
@@ -314,6 +331,14 @@
   "status": "agendado",
   "tentativas": 0,
   "visto": "2026-10-30"
+ },
+ "-_epsLZDz6c": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] -_epsLZDz6c: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "-aRmNUqQIfM": {
   "canal": "UOL",
@@ -780,6 +805,14 @@
   "tentativas": 1,
   "visto": "2026-10-28"
  },
+ "0Np2y_nrwu0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 0Np2y_nrwu0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "0P0KW9Igh_k": {
   "canal": "CNN Brasil",
   "data": "2026-11-04",
@@ -1063,6 +1096,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "0pGyy07swxk": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 0pGyy07swxk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "0pdH50zfbYQ": {
   "canal": "ICL Notícias",
   "data": "2026-10-20",
@@ -1269,12 +1310,28 @@
   "tentativas": 1,
   "visto": "2026-11-02"
  },
+ "1DscBesi96Q": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 1DscBesi96Q: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "1EFiUdpC1zI": {
   "canal": "Jovem Pan News",
   "data": "2026-10-25",
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-25"
+ },
+ "1FCUJe1hSF0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 1FCUJe1hSF0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "1GML6AAVPP8": {
   "canal": "CNN Brasil",
@@ -1289,6 +1346,14 @@
   "status": "sem_legenda",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "1H3Jy3T8ngE": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 1H3Jy3T8ngE: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "1HOZunWzUBk": {
   "canal": "Jovem Pan News",
@@ -1867,9 +1932,10 @@
  "2MznRB6hTeA": {
   "canal": "Jovem Pan News",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] 2MznRB6hTeA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "2N6ia0t7V4I": {
   "canal": "Jovem Pan News",
@@ -1923,6 +1989,14 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "2VyKgRF7MgY": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2VyKgRF7MgY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "2W-LTjVHC6A": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-24",
@@ -1975,9 +2049,10 @@
  "2XfUZgVdWDY": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] 2XfUZgVdWDY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "2XuUF0RtmvM": {
   "canal": "CNN Brasil",
@@ -2009,6 +2084,30 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "2aY35AphS7g": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2aY35AphS7g: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
+ "2bMVnyWVoJA": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2bMVnyWVoJA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
+ "2cayBBGCszs": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2cayBBGCszs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "2eaknvfuyPE": {
   "canal": "CNN Brasil",
   "data": "2026-11-04",
@@ -2026,10 +2125,10 @@
  "2g5L_y_feEk": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-28"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "2gkp46xUACM": {
   "canal": "UOL",
@@ -2058,6 +2157,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "2k6-U_6I70c": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 2k6-U_6I70c: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "2kkoQgmKaPc": {
   "canal": "CNN Brasil",
@@ -2142,10 +2249,10 @@
  "2uUCkOP6t0g": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 2uUCkOP6t0g: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] 2uUCkOP6t0g: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "2ut8kkJv6cA": {
   "canal": "CNN Brasil",
@@ -2247,6 +2354,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-02"
+ },
+ "3A67H68lV_Q": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 3A67H68lV_Q: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "3ABvcjl0yfQ": {
   "canal": "CNN Brasil",
@@ -2427,6 +2542,14 @@
   "tentativas": 1,
   "visto": "2026-11-19"
  },
+ "3YpWNb5R6FQ": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 3YpWNb5R6FQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "3_LDJxtKg1c": {
   "canal": "UOL",
   "data": "",
@@ -2561,10 +2684,10 @@
  "3m2eB_WnL4U": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 3m2eB_WnL4U: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] 3m2eB_WnL4U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "3oo6UBDgulk": {
   "canal": "Jovem Pan News",
@@ -3113,6 +3236,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "4nWewyPw3_8": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 4nWewyPw3_8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "4oDfIwQjMjc": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -3210,10 +3341,10 @@
  "50CkQL9rb8w": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 50CkQL9rb8w: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] 50CkQL9rb8w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "50KeZhMqatw": {
   "canal": "ICL Notícias",
@@ -3381,6 +3512,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "5O0ZMpU0sc0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 5O0ZMpU0sc0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "5PCXQCK94lE": {
   "canal": "GloboNews",
   "data": "2026-10-28",
@@ -3473,12 +3612,28 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "5ZB8eXO1cVs": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 5ZB8eXO1cVs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "5aK916S-odk": {
   "canal": "CNN Brasil",
   "data": "2026-11-01",
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-01"
+ },
+ "5daFocrbmd0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 5daFocrbmd0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "5dzFmvKHmYY": {
   "canal": "CNN Brasil",
@@ -3857,6 +4012,14 @@
   "tentativas": 1,
   "visto": "2026-11-05"
  },
+ "6JLmWzFRU0U": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 6JLmWzFRU0U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "6NGKSa3zNnc": {
   "canal": "Jovem Pan News",
   "data": "2026-10-27",
@@ -4008,6 +4171,14 @@
   "tentativas": 1,
   "visto": "2026-11-04"
  },
+ "6cXx6gHGEhA": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 6cXx6gHGEhA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "6dJ0nynhjTA": {
   "canal": "UOL",
   "data": "",
@@ -4058,6 +4229,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "6kJYeg2_pxM": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 6kJYeg2_pxM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "6mPhQXxcIWw": {
   "canal": "Reinaldo Azevedo",
@@ -4511,6 +4690,14 @@
   "tentativas": 1,
   "visto": "2026-10-28"
  },
+ "7nDBB3IqO6M": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 7nDBB3IqO6M: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "7nDz6UsHzuc": {
   "canal": "Jovem Pan News",
   "data": "2026-11-03",
@@ -4691,6 +4878,14 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "88hRBCJGMns": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 88hRBCJGMns: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "897XVHsWGa8": {
   "canal": "CNN Brasil",
   "data": "2026-10-29",
@@ -4857,6 +5052,14 @@
   "tentativas": 1,
   "visto": "2026-10-31"
  },
+ "8VnTDqADLzQ": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 8VnTDqADLzQ: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "8Vv0PWaEh6E": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-23",
@@ -4885,6 +5088,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-03"
+ },
+ "8amzPF7FANk": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 8amzPF7FANk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "8axFjauaRDY": {
   "canal": "CNN Brasil",
@@ -5411,6 +5622,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "9Vvs1R9SAlM": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] 9Vvs1R9SAlM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "9W14ZEQ2aqg": {
   "canal": "GloboNews",
   "data": "",
@@ -5733,6 +5952,14 @@
   "tentativas": 1,
   "visto": "2026-10-31"
  },
+ "AEQ_PB9-Iak": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] AEQ_PB9-Iak: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "AElxMCPUAeU": {
   "canal": "CNN Brasil",
   "data": "2026-10-22",
@@ -5857,6 +6084,14 @@
   "tentativas": 1,
   "visto": "2026-12-15"
  },
+ "ASXB5zauMJw": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ASXB5zauMJw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "ASrSiOTKFgo": {
   "canal": "UOL",
   "data": "2026-11-02",
@@ -5877,6 +6112,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-25"
+ },
+ "AVz3627Y74s": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] AVz3627Y74s: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "AWobx_MBvMA": {
   "canal": "CNN Brasil",
@@ -6133,6 +6376,14 @@
   "tentativas": 1,
   "visto": "2026-10-24"
  },
+ "ArDPCsuUrJE": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ArDPCsuUrJE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "As1eY0SkpIA": {
   "canal": "Jovem Pan News",
   "data": "2026-10-23",
@@ -6207,10 +6458,10 @@
  "B0jxRnviIMk": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] B0jxRnviIMk: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] B0jxRnviIMk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "B3ZDKCXmfRA": {
   "canal": "UOL",
@@ -6754,6 +7005,14 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "ByEL7iFj3pY": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ByEL7iFj3pY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "ByVrAmj81dc": {
   "canal": "CNN Brasil",
   "data": "2026-11-05",
@@ -6812,6 +7071,14 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "C6-YKOTOKdc": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] C6-YKOTOKdc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "C6kDLwlsA94": {
   "canal": "UOL",
   "data": "",
@@ -6833,6 +7100,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "C8sOUXR3Er0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] C8sOUXR3Er0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "CAE-z9yT0oQ": {
   "canal": "Jovem Pan News",
@@ -6937,6 +7212,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "CLYC25uUYsA": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] CLYC25uUYsA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "CLb2YzMHbLg": {
   "canal": "CNN Brasil",
@@ -7107,6 +7390,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "Cm2FS0Q_gNo": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Cm2FS0Q_gNo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "CmP_IIwebGA": {
   "canal": "CNN Brasil",
@@ -7296,6 +7587,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-29"
+ },
+ "DA0X-p9aWdY": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] DA0X-p9aWdY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "DANHbM8l7cM": {
   "canal": "UOL",
@@ -8446,6 +8745,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "FWU3Tx_O_XA": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] FWU3Tx_O_XA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "FWz6s4Jp2SY": {
   "canal": "CNN Brasil",
   "data": "2026-10-27",
@@ -8679,10 +8986,10 @@
  "FwcNnr1fwkE": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] FwcNnr1fwkE: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] FwcNnr1fwkE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "FwxLgmU1PtM": {
   "canal": "UOL",
@@ -9027,6 +9334,14 @@
   "tentativas": 1,
   "visto": "2026-11-22"
  },
+ "GT2GTBIjOsg": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] GT2GTBIjOsg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "GTGR00p22r8": {
   "canal": "UOL",
   "data": "2026-11-02",
@@ -9209,6 +9524,14 @@
   "tentativas": 1,
   "visto": "2026-10-22"
  },
+ "GqxrKhz-CBc": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] GqxrKhz-CBc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "GtbWHHfENUM": {
   "canal": "GloboNews",
   "data": "",
@@ -9227,10 +9550,10 @@
  "GvzZyF4UFkU": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] GvzZyF4UFkU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "erro": "DownloadError: ERROR: [youtube] GvzZyF4UFkU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-28"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "Gz6eHwkjWbs": {
   "canal": "GloboNews",
@@ -9318,6 +9641,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-03"
+ },
+ "H9pbjRsNE_4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] H9pbjRsNE_4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "HBTMVgxuSKM": {
   "canal": "Jovem Pan News",
@@ -9439,10 +9770,10 @@
  "HTLA-KQZ7ao": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] HTLA-KQZ7ao: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] HTLA-KQZ7ao: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "HU_yxPEXNk0": {
   "canal": "Jovem Pan News",
@@ -9669,9 +10000,10 @@
  "HoHif3osUJQ": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] HoHif3osUJQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "HoXiXXA8E-o": {
   "canal": "Jovem Pan News",
@@ -10218,6 +10550,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "Iuv6KvHo_JM": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Iuv6KvHo_JM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "Iw3NScx-g6k": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -10512,6 +10852,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-22"
+ },
+ "JMc0lREemo0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] JMc0lREemo0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "JNXig9GktHI": {
   "canal": "UOL",
@@ -11864,6 +12212,14 @@
   "tentativas": 1,
   "visto": "2026-10-26"
  },
+ "M5UQbE7WT3A": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] M5UQbE7WT3A: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "M5WGyImwp9U": {
   "canal": "UOL",
   "data": "2026-10-26",
@@ -11877,6 +12233,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "M6Pmm4e8QcI": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] M6Pmm4e8QcI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "M6nC5D3CN9Y": {
   "canal": "ICL Notícias",
@@ -11892,6 +12256,14 @@
   "status": "ok",
   "tentativas": 2,
   "visto": "2026-10-30"
+ },
+ "M7jnNpo-3s0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] M7jnNpo-3s0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "M7mByYxq6tE": {
   "canal": "CNN Brasil",
@@ -11995,6 +12367,14 @@
   "tentativas": 1,
   "visto": "2026-11-23"
  },
+ "MN6AIm0xmGE": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] MN6AIm0xmGE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "MNgXpCJtg6c": {
   "canal": "Jovem Pan News",
   "data": "2026-10-31",
@@ -12016,6 +12396,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-19"
+ },
+ "MRgABd_MLrw": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] MRgABd_MLrw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "MUM5-yDyRik": {
   "canal": "CNN Brasil",
@@ -12316,9 +12704,10 @@
  "MzmWoFRc5LE": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-28"
+  "erro": "DownloadError: ERROR: [youtube] MzmWoFRc5LE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -12480,6 +12869,14 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "NDAYTJ9O52w": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] NDAYTJ9O52w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "NE2OyeWPQts": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -12557,6 +12954,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "NT-zX4xRx3w": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] NT-zX4xRx3w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "NTwh1iMOl98": {
   "canal": "CNN Brasil",
@@ -13029,6 +13434,14 @@
   "tentativas": 2,
   "visto": "2026-10-23"
  },
+ "ONXEqwbodD4": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ONXEqwbodD4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "ONkA7CJZCw4": {
   "canal": "Jovem Pan News",
   "data": "2026-11-03",
@@ -13165,6 +13578,14 @@
   "tentativas": 1,
   "visto": "2026-11-04"
  },
+ "OfvXE03casU": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] OfvXE03casU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "OguOjiARs4Y": {
   "canal": "CNN Brasil",
   "data": "2026-11-04",
@@ -13263,6 +13684,14 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "Ot_1U6O4tco": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Ot_1U6O4tco: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "OtmimZ3xXyg": {
   "canal": "ICL Notícias",
   "data": "",
@@ -13336,6 +13765,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-28"
+ },
+ "P42LCRlXCxE": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] P42LCRlXCxE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "P4msRIprOHE": {
   "canal": "Jovem Pan News",
@@ -13849,6 +14286,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "Q6uAL3jQa5A": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Q6uAL3jQa5A: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "Q7vfTLVSrKg": {
   "canal": "Jovem Pan News",
   "data": "2026-11-01",
@@ -13913,6 +14358,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "QIBnHjc3sQ4": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] QIBnHjc3sQ4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "QKPQ9AVKk3s": {
   "canal": "Reinaldo Azevedo",
@@ -13996,9 +14449,10 @@
  "QUdjKi_YSYk": {
   "canal": "UOL",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] QUdjKi_YSYk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "QXbFkhoOohc": {
   "canal": "Jovem Pan News",
@@ -14187,6 +14641,22 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-04"
+ },
+ "QyCJ5bCoxw4": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] QyCJ5bCoxw4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
+ "QzWTnKKqE7Y": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] QzWTnKKqE7Y: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "R-eUBCQ57xE": {
   "canal": "Reinaldo Azevedo",
@@ -14656,6 +15126,14 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "RknnlyHlP_Y": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] RknnlyHlP_Y: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "RkqvxB9l7Mk": {
   "canal": "CNN Brasil",
   "data": "2026-11-03",
@@ -15016,6 +15494,14 @@
   "tentativas": 1,
   "visto": "2026-11-23"
  },
+ "SWqNVwCipAk": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] SWqNVwCipAk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "SXUD3BzV0Ac": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -15130,6 +15616,14 @@
   "tentativas": 2,
   "visto": "2026-10-22"
  },
+ "Sg8bSVV1CG8": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Sg8bSVV1CG8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "SiqcxZoSQS4": {
   "canal": "CNN Brasil",
   "data": "2026-10-30",
@@ -15215,6 +15709,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-16"
+ },
+ "SszMryugcds": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] SszMryugcds: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "SuMVaS-Gd20": {
   "canal": "Jovem Pan News",
@@ -15974,6 +16476,14 @@
   "tentativas": 1,
   "visto": "2026-10-23"
  },
+ "UIDLfdv9aso": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] UIDLfdv9aso: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "UKns0h2VEmE": {
   "canal": "UOL",
   "data": "2026-10-24",
@@ -16008,6 +16518,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-04"
+ },
+ "UOPs_QmAyYE": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] UOPs_QmAyYE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "UOSPGUw4Es0": {
   "canal": "GloboNews",
@@ -16158,6 +16676,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-04"
+ },
+ "UaLhUCs8_Z0": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] UaLhUCs8_Z0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "Udbif_KlXAA": {
   "canal": "CNN Brasil",
@@ -16699,10 +17225,10 @@
  "VgUPKcOJw_E": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-28"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "VjDarVk1-no": {
   "canal": "UOL",
@@ -16728,10 +17254,10 @@
  "Vm_8dw5pO9U": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] Vm_8dw5pO9U: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] Vm_8dw5pO9U: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "Vms0Ab2LtL8": {
   "canal": "UOL",
@@ -17286,6 +17812,14 @@
   "tentativas": 1,
   "visto": "2026-10-25"
  },
+ "WhT-0qvCDEU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] WhT-0qvCDEU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "Wj_M1JgAG8o": {
   "canal": "UOL",
   "data": "2026-10-26",
@@ -17811,9 +18345,10 @@
  "XegHBos_HF8": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] XegHBos_HF8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "XfPaArzKchQ": {
   "canal": "CNN Brasil",
@@ -17921,6 +18456,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "XtEu19zRzLs": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] XtEu19zRzLs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "Xtjme4P-uns": {
   "canal": "UOL",
   "data": "",
@@ -18006,6 +18549,14 @@
   "status": "sem_legenda",
   "tentativas": 2,
   "visto": "2026-11-01"
+ },
+ "Y58LRfyReGM": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Y58LRfyReGM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "Y6umd_vo4Z4": {
   "canal": "Jovem Pan News",
@@ -18231,9 +18782,10 @@
  "YVW3vgwkdko": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] YVW3vgwkdko: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "YVnKGDHZ8BQ": {
   "canal": "Jovem Pan News",
@@ -18492,9 +19044,10 @@
  "Z0oj_2Q_TM4": {
   "canal": "UOL",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] Z0oj_2Q_TM4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "Z2I_B4oQG2M": {
   "canal": "UOL",
@@ -18570,6 +19123,14 @@
   "status": "antigo",
   "tentativas": 1,
   "visto": "2026-10-22"
+ },
+ "ZEVWzpy_zmM": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ZEVWzpy_zmM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "ZGJKpVQgZ0o": {
   "canal": "Reinaldo Azevedo",
@@ -18691,10 +19252,10 @@
  "ZTJwXZrQfjQ": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] ZTJwXZrQfjQ: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] ZTJwXZrQfjQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "ZU7EeInddvo": {
   "canal": "CNN Brasil",
@@ -18745,6 +19306,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-28"
+ },
+ "Zc2RUNk-gG0": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] Zc2RUNk-gG0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "ZcQ9zv9qFG0": {
   "canal": "CNN Brasil",
@@ -19050,6 +19619,14 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "_MwWyUV8jtE": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] _MwWyUV8jtE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "_NJ0QzGZBIk": {
   "canal": "UOL",
   "data": "2026-10-24",
@@ -19078,6 +19655,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "_PCmZFxlqP4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] _PCmZFxlqP4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "_PXPu89ZjIQ": {
   "canal": "CNN Brasil",
@@ -19359,6 +19944,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "a0rT0MRyro4": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] a0rT0MRyro4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "a1FJdPhh1i4": {
   "canal": "Reinaldo Azevedo",
@@ -19755,6 +20348,14 @@
   "tentativas": 2,
   "visto": "2026-10-25"
  },
+ "akOK8-aYO2E": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] akOK8-aYO2E: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "al2whpEnDSU": {
   "canal": "UOL",
   "data": "2026-10-22",
@@ -19783,6 +20384,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "ap8qKtigrFM": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ap8qKtigrFM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "apqp61bci9w": {
   "canal": "UOL",
@@ -19911,6 +20520,14 @@
   "status": "ok",
   "tentativas": 2,
   "visto": "2026-10-24"
+ },
+ "b7ifH2cacw0": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] b7ifH2cacw0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "b8iiq_KEHfw": {
   "canal": "UOL",
@@ -20124,6 +20741,14 @@
   "tentativas": 1,
   "visto": "2026-11-02"
  },
+ "bdOruXHU0Z4": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] bdOruXHU0Z4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "bda3ZLPJOlY": {
   "canal": "Jovem Pan News",
   "data": "2026-10-25",
@@ -20216,12 +20841,28 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "bkGFmFwZK7A": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] bkGFmFwZK7A: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "bkeJLdlTEwc": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-26",
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-26"
+ },
+ "bkhmAdPgV08": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] bkhmAdPgV08: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "blFywCkqnt8": {
   "canal": "Jovem Pan News",
@@ -21479,6 +22120,14 @@
   "tentativas": 1,
   "visto": "2026-12-16"
  },
+ "e_R5HZZ-5YQ": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] e_R5HZZ-5YQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "eauaDIvamcI": {
   "canal": "ICL Notícias",
   "data": "",
@@ -21919,6 +22568,14 @@
   "tentativas": 1,
   "visto": "2026-10-27"
  },
+ "fNlpKOcaXx8": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] fNlpKOcaXx8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "fNruJIO5-jk": {
   "canal": "UOL",
   "data": "2026-10-26",
@@ -21937,10 +22594,10 @@
  "fQYDFE7REJ4": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] fQYDFE7REJ4: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] fQYDFE7REJ4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "fTRUA07FD5Y": {
   "canal": "UOL",
@@ -22027,6 +22684,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-11-23"
+ },
+ "f_D1GMF4csQ": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] f_D1GMF4csQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "faMM5ajPlRM": {
   "canal": "CNN Brasil",
@@ -22180,6 +22845,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-27"
+ },
+ "frzNpXjQ1Fo": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] frzNpXjQ1Fo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "fsX3aEh-ugI": {
   "canal": "UOL",
@@ -22508,6 +23181,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "gV7nwUxV00o": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] gV7nwUxV00o: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "gVnX3BOUWFU": {
   "canal": "ICL Notícias",
   "data": "",
@@ -22703,10 +23384,10 @@
  "gxw4QnRV2Js": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] gxw4QnRV2Js: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "erro": "DownloadError: ERROR: [youtube] gxw4QnRV2Js: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-28"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "gyZnsY_8dQM": {
   "canal": "Reinaldo Azevedo",
@@ -22714,6 +23395,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-31"
+ },
+ "gykZ_9x8Ark": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] gykZ_9x8Ark: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "gyy98qqaWFU": {
   "canal": "CNN Brasil",
@@ -22822,6 +23511,14 @@
   "tentativas": 1,
   "visto": "2026-11-03"
  },
+ "hEbcl45DN_4": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] hEbcl45DN_4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "hFIMku17Oqo": {
   "canal": "Jovem Pan News",
   "data": "2026-11-05",
@@ -22835,6 +23532,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-23"
+ },
+ "hFVL1Zppyow": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] hFVL1Zppyow: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "hFvkf32Bbyg": {
   "canal": "UOL",
@@ -22987,6 +23692,14 @@
   "tentativas": 1,
   "visto": "2026-11-05"
  },
+ "he7vNM0dPpA": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] he7vNM0dPpA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "hggTk9_c0pg": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-11-04",
@@ -23137,9 +23850,10 @@
  "hvGNDiWA3RM": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-28"
+  "erro": "DownloadError: ERROR: [youtube] hvGNDiWA3RM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "hxX2vdVWBKw": {
   "canal": "Jovem Pan News",
@@ -23192,6 +23906,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-04"
+ },
+ "i18jxOye17A": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] i18jxOye17A: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "i2FdaTJ4Kz4": {
   "canal": "CNN Brasil",
@@ -23466,6 +24188,14 @@
   "tentativas": 2,
   "visto": "2026-11-03"
  },
+ "ijh8g_aBBVU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ijh8g_aBBVU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "ijjCpLSq42g": {
   "canal": "CNN Brasil",
   "data": "2026-10-26",
@@ -23491,10 +24221,10 @@
  "ilLH_AYH9kQ": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] ilLH_AYH9kQ: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] ilLH_AYH9kQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "impSTT4MXHQ": {
   "canal": "CNN Brasil",
@@ -23560,6 +24290,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "irG2FSb3Ubg": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] irG2FSb3Ubg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "irJ6ovVdhrs": {
   "canal": "CNN Brasil",
@@ -23998,6 +24736,14 @@
   "tentativas": 1,
   "visto": "2026-10-30"
  },
+ "jhBjj9ABDio": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] jhBjj9ABDio: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "jjYLhoUa6Ys": {
   "canal": "Jovem Pan News",
   "data": "2026-10-23",
@@ -24057,6 +24803,14 @@
   "status": "erro",
   "tentativas": 4,
   "visto": "2026-12-25"
+ },
+ "ju5rDznNkNw": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] ju5rDznNkNw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "jvHNTwbm7-c": {
   "canal": "UOL",
@@ -24384,6 +25138,14 @@
   "tentativas": 1,
   "visto": "2026-11-02"
  },
+ "kUlJYOnQi_w": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] kUlJYOnQi_w: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "kUtDBcq8wso": {
   "canal": "ICL Notícias",
   "data": "2026-10-16",
@@ -24405,6 +25167,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-29"
+ },
+ "kVsgS5QPklU": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] kVsgS5QPklU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "kWjoP1dcJoo": {
   "canal": "Jovem Pan News",
@@ -24485,6 +25255,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "kcePY56o8Q4": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] kcePY56o8Q4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "ke-2HiRrMCc": {
   "canal": "GloboNews",
@@ -24619,6 +25397,14 @@
   "status": "erro",
   "tentativas": 2,
   "visto": "2026-12-28"
+ },
+ "kxpW1Ql_l7I": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] kxpW1Ql_l7I: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "kyVZ9RkKADk": {
   "canal": "UOL",
@@ -24821,6 +25607,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-24"
+ },
+ "lMnZEBH6QmI": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] lMnZEBH6QmI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "lO6zooFHVFI": {
   "canal": "Jovem Pan News",
@@ -25131,9 +25925,10 @@
  "ltKWMsNBcgA": {
   "canal": "CNN Brasil",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-25"
+  "erro": "DownloadError: ERROR: [youtube] ltKWMsNBcgA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "ltVjqs8T7QA": {
   "canal": "ICL Notícias",
@@ -25453,9 +26248,10 @@
  "mXRdjkSXaRg": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-28"
+  "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "mXxxGeJsKtA": {
   "canal": "CNN Brasil",
@@ -25464,6 +26260,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-16"
+ },
+ "mYcgraqHKn8": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] mYcgraqHKn8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "m_TNtuUlqt0": {
   "canal": "CNN Brasil",
@@ -25478,6 +26282,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-04"
+ },
+ "mbV62mCX7GM": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] mbV62mCX7GM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "mcJd13MULNA": {
   "canal": "UOL",
@@ -25967,6 +26779,14 @@
   "tentativas": 2,
   "visto": "2026-10-24"
  },
+ "nZVBqlUWOBU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] nZVBqlUWOBU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "nZb_R8ShTRI": {
   "canal": "Jovem Pan News",
   "data": "2026-10-31",
@@ -26252,12 +27072,28 @@
   "tentativas": 1,
   "visto": "2026-10-29"
  },
+ "o7RVYgqORGA": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] o7RVYgqORGA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "o7WjBeHW490": {
   "canal": "CNN Brasil",
   "data": "2026-10-30",
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-30"
+ },
+ "oAgpOCZXRY8": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] oAgpOCZXRY8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "oBOlbh9VB3A": {
   "canal": "CNN Brasil",
@@ -26671,6 +27507,14 @@
   "tentativas": 1,
   "visto": "2026-10-22"
  },
+ "onbPB7wbUDU": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] onbPB7wbUDU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "ooOaFryZpDM": {
   "canal": "Jovem Pan News",
   "data": "",
@@ -27081,6 +27925,14 @@
   "status": "erro",
   "tentativas": 1,
   "visto": "2026-12-20"
+ },
+ "pXiGzj8J8Ec": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] pXiGzj8J8Ec: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "pYHq9HQCJGY": {
   "canal": "UOL",
@@ -27575,6 +28427,14 @@
   "tentativas": 1,
   "visto": "2026-12-20"
  },
+ "q_j4sOyuVTQ": {
+  "canal": "GloboNews",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] q_j4sOyuVTQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "q_swspEMoAY": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-10-29",
@@ -27640,6 +28500,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-05"
+ },
+ "qhnaT6lUJ70": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] qhnaT6lUJ70: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "qkNGxX_wEcE": {
   "canal": "Jovem Pan News",
@@ -27826,6 +28694,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-25"
+ },
+ "r00ZxnEVMGk": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] r00ZxnEVMGk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "r0O_EJNIkvk": {
   "canal": "GloboNews",
@@ -28065,10 +28941,10 @@
  "rPT2fbCX0sw": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] rPT2fbCX0sw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
+  "erro": "DownloadError: ERROR: [youtube] rPT2fbCX0sw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-28"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "rRZYM-wuz5I": {
   "canal": "UOL",
@@ -29371,10 +30247,10 @@
  "tgwFSa8fFOE": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] tgwFSa8fFOE: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] tgwFSa8fFOE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "thMIQRtLHpw": {
   "canal": "CNN Brasil",
@@ -29694,9 +30570,10 @@
  "uHfJ3OxWsDw": {
   "canal": "ICL Notícias",
   "data": "",
-  "status": "agendado",
-  "tentativas": 0,
-  "visto": "2026-12-28"
+  "erro": "DownloadError: ERROR: [youtube] uHfJ3OxWsDw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "uJq1TbnFZvg": {
   "canal": "Reinaldo Azevedo",
@@ -29704,6 +30581,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-01"
+ },
+ "uKpRysvd2SI": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] uKpRysvd2SI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "uKyXuiLHHts": {
   "canal": "Jovem Pan News",
@@ -29730,10 +30615,10 @@
  "uMlxZDhPRz4": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] uMlxZDhPRz4: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] uMlxZDhPRz4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "uN07xqKjV_A": {
   "canal": "CNN Brasil",
@@ -29955,10 +30840,10 @@
  "uhQBROTI9FA": {
   "canal": "UOL",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] uhQBROTI9FA: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] uhQBROTI9FA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "uhrkisXRlU8": {
   "canal": "Jovem Pan News",
@@ -30144,10 +31029,10 @@
  "vAWJfZJQWaE": {
   "canal": "GloboNews",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] vAWJfZJQWaE: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] vAWJfZJQWaE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-25"
+  "tentativas": 2,
+  "visto": "2026-12-29"
  },
  "vBZ8DXRwcGQ": {
   "canal": "CNN Brasil",
@@ -30162,6 +31047,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-10-31"
+ },
+ "vFny8rQdYtw": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] vFny8rQdYtw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "vI2sad6VIEA": {
   "canal": "Reinaldo Azevedo",
@@ -30750,6 +31643,14 @@
   "tentativas": 1,
   "visto": "2026-10-28"
  },
+ "wRRksNAHu_k": {
+  "canal": "UOL",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] wRRksNAHu_k: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
  "wTyXvD2NReM": {
   "canal": "Reinaldo Azevedo",
   "data": "2026-11-03",
@@ -31117,6 +32018,14 @@
   "status": "antigo",
   "tentativas": 1,
   "visto": "2026-10-25"
+ },
+ "x9wz6mYhVeE": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] x9wz6mYhVeE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "xAGNXPL7ajg": {
   "canal": "CNN Brasil",
@@ -31497,6 +32406,14 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-03"
+ },
+ "xyZ2lYFW6bQ": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] xyZ2lYFW6bQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "y-8qqIW2yIo": {
   "canal": "CNN Brasil",
@@ -31985,6 +32902,22 @@
   "status": "ok",
   "tentativas": 1,
   "visto": "2026-11-03"
+ },
+ "z1izx0caSRE": {
+  "canal": "Jovem Pan News",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] z1izx0caSRE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
+ },
+ "z2oc3NzZzd0": {
+  "canal": "CNN Brasil",
+  "data": "",
+  "erro": "DownloadError: ERROR: [youtube] z2oc3NzZzd0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you a",
+  "status": "erro",
+  "tentativas": 1,
+  "visto": "2026-12-29"
  },
  "z3CJ4EyHfwY": {
   "canal": "GloboNews",
