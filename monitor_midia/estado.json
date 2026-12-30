@@ -293,8 +293,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-29"
+  "tentativas": 3,
+  "visto": "2026-12-30"
  },
  "-WiJNl6j2PI": {
   "canal": "Reinaldo Azevedo",
@@ -2127,8 +2127,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] 2g5L_y_feEk: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-29"
+  "tentativas": 4,
+  "visto": "2026-12-30"
  },
  "2gkp46xUACM": {
   "canal": "UOL",
@@ -4025,7 +4025,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-29"
+  "visto": "2026-12-30"
  },
  "6NGKSa3zNnc": {
   "canal": "Jovem Pan News",
@@ -8019,7 +8019,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-29"
+  "visto": "2026-12-30"
  },
  "Dtvx05E-iGI": {
   "canal": "Reinaldo Azevedo",
@@ -12734,7 +12734,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 1,
-  "visto": "2026-12-29"
+  "visto": "2026-12-30"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -17261,8 +17261,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] VgUPKcOJw_E: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 3,
-  "visto": "2026-12-29"
+  "tentativas": 4,
+  "visto": "2026-12-30"
  },
  "VjDarVk1-no": {
   "canal": "UOL",
@@ -23886,8 +23886,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] hvGNDiWA3RM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-29"
+  "tentativas": 3,
+  "visto": "2026-12-30"
  },
  "hxX2vdVWBKw": {
   "canal": "Jovem Pan News",
@@ -26284,8 +26284,8 @@
   "data": "",
   "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 2,
-  "visto": "2026-12-29"
+  "tentativas": 3,
+  "visto": "2026-12-30"
  },
  "mXxxGeJsKtA": {
   "canal": "CNN Brasil",
@@ -28734,7 +28734,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-29"
+  "visto": "2026-12-30"
  },
  "r00ZxnEVMGk": {
   "canal": "CNN Brasil",
@@ -30613,7 +30613,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 1,
-  "visto": "2026-12-29"
+  "visto": "2026-12-30"
  },
  "uJq1TbnFZvg": {
   "canal": "Reinaldo Azevedo",
