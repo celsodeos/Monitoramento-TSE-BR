@@ -291,10 +291,10 @@
  "-WGSI_DjVP8": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] -WGSI_DjVP8: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-30"
+  "tentativas": 5,
+  "visto": "2026-12-31"
  },
  "-WiJNl6j2PI": {
   "canal": "Reinaldo Azevedo",
@@ -4155,10 +4155,10 @@
  "6KSVwcyeFnU": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] 6KSVwcyeFnU: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] 6KSVwcyeFnU: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-30"
+  "tentativas": 2,
+  "visto": "2026-12-31"
  },
  "6NGKSa3zNnc": {
   "canal": "Jovem Pan News",
@@ -7515,7 +7515,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-30"
+  "visto": "2026-12-31"
  },
  "CSUEcXEsMvA": {
   "canal": "GloboNews",
@@ -8248,10 +8248,10 @@
  "DtNW2Me-41w": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] DtNW2Me-41w: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] DtNW2Me-41w: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-30"
+  "tentativas": 2,
+  "visto": "2026-12-31"
  },
  "Dtvx05E-iGI": {
   "canal": "Reinaldo Azevedo",
@@ -13037,7 +13037,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 1,
-  "visto": "2026-12-30"
+  "visto": "2026-12-31"
  },
  "N-NUdSXSmSc": {
   "canal": "Reinaldo Azevedo",
@@ -24432,7 +24432,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 0,
-  "visto": "2026-12-30"
+  "visto": "2026-12-31"
  },
  "hsKHQmSu9a4": {
   "canal": "Jovem Pan News",
@@ -26933,10 +26933,10 @@
  "mXRdjkSXaRg": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] mXRdjkSXaRg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 4,
-  "visto": "2026-12-30"
+  "tentativas": 5,
+  "visto": "2026-12-31"
  },
  "mXxxGeJsKtA": {
   "canal": "CNN Brasil",
@@ -29476,10 +29476,10 @@
  "r-z5WTE6PiA": {
   "canal": "ICL Notícias",
   "data": "",
-  "erro": "DownloadError: ERROR: [youtube] r-z5WTE6PiA: Vídeo indisponível. O conteúdo não está disponível.",
+  "erro": "DownloadError: ERROR: [youtube] r-z5WTE6PiA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade",
   "status": "erro",
-  "tentativas": 1,
-  "visto": "2026-12-30"
+  "tentativas": 2,
+  "visto": "2026-12-31"
  },
  "r00ZxnEVMGk": {
   "canal": "CNN Brasil",
@@ -31366,7 +31366,7 @@
   "data": "",
   "status": "agendado",
   "tentativas": 1,
-  "visto": "2026-12-30"
+  "visto": "2026-12-31"
  },
  "uJq1TbnFZvg": {
   "canal": "Reinaldo Azevedo",
